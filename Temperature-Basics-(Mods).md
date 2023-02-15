@@ -32,4 +32,4 @@ int maxTemperature = entity.thermoo$getMaxTemperature(); // Gets the maximum tem
 <br>
 <br>
 
-**Next:** [Temperature Attributes]()
+**Next:** [Temperature Attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Attributes-(Mods))
