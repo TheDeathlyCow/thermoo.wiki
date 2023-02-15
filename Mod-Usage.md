@@ -20,4 +20,10 @@ dependencies {
 
 Replace 'VERSION' with the version you want to use. See the available versions on [Jitpack](https://jitpack.io/#TheDeathlyCow/thermoo)
 
+# Usage 
+
+The following guides provide explanations and examples for using temperature in your own mod:
+
+1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Mods))
+2. [Temperature Attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Attributes-(Mods))
 
