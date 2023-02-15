@@ -8,7 +8,7 @@ The base value for both of these attributes is `40.0`. However, you may wish to 
 
 ## Resistances
 
-The attributes of Frost- and Heat Resistance both control how temperature changes (applied with `TemperatureAware#thermoo$addTemperature`) are, as the name implies, resisted. Frost Resistance deals with *negative* changes in temperature, while Heat Resistance deals with *positive* changes in temperature. Frost and Heat Resistance control the return value of `TemperautreAware#thermoo$getColdResistance` and `TemperatureAware#thermoo$getHeatResistance`, respectively. Each point of these resistances corresponds, most of the time, to a 10% decrease in the change being applied. More about how resistance works can be found in the next section. 
+The attributes of Frost- and Heat Resistance both control how temperature changes (applied with `TemperatureAware#thermoo$addTemperature`) are, as the name implies, resisted. Frost Resistance deals with *negative* changes in temperature, while Heat Resistance deals with *positive* changes in temperature. Frost and Heat Resistance control the return value of `TemperautreAware#thermoo$getColdResistance` and `TemperatureAware#thermoo$getHeatResistance`, respectively. More about how resistance works can be found in the next section. 
 
 ## Examples
 
