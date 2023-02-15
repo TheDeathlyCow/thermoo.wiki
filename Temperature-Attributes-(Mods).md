@@ -30,7 +30,7 @@ public abstract class PlayerEntityMixin {
 }
 ```
 
-### Example: Get the Resistance of an Entity
+### Example: Get the Resistances of an Entity
 
 ```java
 LivingEntity entity;
