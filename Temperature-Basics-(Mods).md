@@ -29,5 +29,7 @@ int minTemperature = entity.thermoo$getMinTemperature(); // Gets the minimum tem
 int maxTemperature = entity.thermoo$getMaxTemperature(); // Gets the maximum temperature - this value will be either zero or positive
 ```
 
+<br>
+<br>
 
-Next: [Temperature Attributes]()
+**Next:** [Temperature Attributes]()
