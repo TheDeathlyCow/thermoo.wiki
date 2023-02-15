@@ -6,7 +6,7 @@ The base value for both of these attributes is `40.0`. However, you may wish to 
 
 ## Examples
 
-### Example: Overriding the Min Temperature of Players
+### Example: Overriding the Minimum Temperature of Players
 
 ```java
 @Mixin(PlayerEntity.class)
@@ -17,8 +17,8 @@ public abstract class PlayerEntityMixin {
             at = @At("TAIL")
     )
     private static void overrideDefaultMinimumTemperatureValue(CallbackInfoReturnable<DefaultAttributeContainer.Builder> cir) {
-        DefaultAttributeContainer.Builder attributeBuilder = cir.getReturnValue();
-        attributeBuilder.add(ThermooAttributes.MIN_TEMPERATURE, 45.0d);
+        DefaultAttributeContainer.Builder attributeBuilder = cir.getReturnValue(); // get attribute builder
+        attributeBuilder.add(ThermooAttributes.MIN_TEMPERATURE, 45.0d); // override the default value
     }
     
 }
