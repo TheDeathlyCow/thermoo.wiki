@@ -1,6 +1,6 @@
 Thermoo is a temperature library mod for Minecraft, targeting the Fabric ecosystem. It is meant to help provide compatibility between mods and datapacks that use temperature as a core mechanic, such as Frostiful.
 
-# Usage pages
+# Usage
 
 ## For Fabric Mods
 
