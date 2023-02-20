@@ -26,4 +26,5 @@ The following guides provide explanations and examples for using temperature in 
 
 1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Mods))
 2. [Temperature Attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Attributes-(Mods))
+3. [Temperature Changes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Changes-(Mods))
 
