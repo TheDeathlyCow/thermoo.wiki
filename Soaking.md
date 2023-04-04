@@ -1,0 +1,32 @@
+Similar to temperature, wetness is also a tracked attribute in Thermoo. Soakble entities are defined through the `Soakable` interface, which is interface injected into `LivingEntity` so that you may use its methods without needing to cast instances of `LivingEntity`. Wetness is also a synced data attribute of all living entities. It is tracked as a bounded variable between 0 and 600 called `WetTicks`. 
+
+# Usage
+
+Wetness is most commonly used in conjunction with passive temperature changes. 
+
+# Examples
+
+## Example: Setting wetness of an entity
+
+```java
+LivingEntity entity; // source this from somewhere
+
+entity.thermoo$setWetTicks(10); // works without needing to cast to TemperatureAware
+```
+
+## Example: Getting wetness of an entity
+
+```java
+LivingEntity entity; // source this from somwhere
+
+int wet = entity.thermoo$getWetTicks();
+```
+
+## Example: Get the percentage wetness scale of an entity
+
+
+```java
+LivingEntity entity; // source this from somwhere
+
+float scale = entity.thermoo$getSoakedScale();
+```
