@@ -1,0 +1,1 @@
+Temperature effects are data-driven ways of adding effects to temperature under certain conditions.
