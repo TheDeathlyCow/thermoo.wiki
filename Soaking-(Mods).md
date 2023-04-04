@@ -32,4 +32,4 @@ float scale = entity.thermoo$getSoakedScale(); // Returns percentage scale from 
 ```
 
 
-**Next:** [Environment Controller](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Attributes-(Mods))
+**Next:** [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
