@@ -27,6 +27,6 @@ The following guides provide explanations and examples for using temperature in 
 1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Mods))
 2. [Temperature Attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Attributes-(Mods))
 3. [Temperature Changes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Changes-(Mods))
-4. []()
+4. [Soaking](https://github.com/TheDeathlyCow/thermoo/wiki/Soaking-(Mods))
 5. [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
 
