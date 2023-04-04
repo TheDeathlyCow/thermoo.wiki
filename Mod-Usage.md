@@ -29,4 +29,4 @@ The following guides provide explanations and examples for using temperature in 
 3. [Temperature Changes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Changes-(Mods))
 4. [Soaking](https://github.com/TheDeathlyCow/thermoo/wiki/Soaking-(Mods))
 5. [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
-
+6. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
