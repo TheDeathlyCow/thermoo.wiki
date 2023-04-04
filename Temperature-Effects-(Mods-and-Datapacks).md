@@ -1,1 +1,45 @@
-Temperature effects are data-driven ways of adding effects to temperature under certain conditions. Some examples include damage, status effects, and attribute modifiers. They are used by both mods and datapacks. For mods, you should place your files in `src/main/resources/data/[modid]/thermoo/temperature_effects` and for datapacks, they should instead be placed in `[world]/datapacks/your_datapack/[namespace]/thermoo/temperature_effects`.
+Temperature effects are data-driven ways of adding effects to temperature under certain conditions. Some examples include damage, status effects, and attribute modifiers. They are used by both mods and datapacks. For mods, you should place your files in `src/main/resources/data/[modid]/thermoo/temperature_effects` and for datapacks, they should instead be placed in `[world]/datapacks/your_datapack/data/[namespace]/thermoo/temperature_effects`.
+
+# JSON format
+
+Temperature effects come in the following JSON format:
+
+* `type`: Resource location/Identifier of the type. By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:scaling_attribute_modifier`, and `thermoo:freeze_damage_legacy`
+* `entity`: A [datapack predicate](https://minecraft.fandom.com/wiki/Predicate)
+* `temperature_scale_range`: An int provider that specifies at what temperature *scales* the effect should apply on. Note that the scale is a percentage from 0-1, not their actual temperature value. OPTIONAL: will accept any temperature scale if not specified
+* `config`: A JSON compound, format dependent on `type`
+
+# Temperature Effect Types
+
+## Empty
+
+The empty temperature effect, as the name implies, does nothing. It is primarily useful for overriding/deleting temperature effects from higher-priority mods or datapacks.
+
+### Config JSON format
+
+If the `type` is `thermoo:empty`, the `config` can be left as an empty object. Note that it must still be specified! 
+
+## Status Effect
+
+The status effect temperature effect applies the specified status effect(s) (aka potion effects) to the affected entity
+
+### Config JSON format
+If the type is `thermoo:status_effect`, the `config` has the following format:
+
+* `effects`: A list of effects, which have the following format:
+    - `type`: A resource location/identifier of the status effect type. For example, `minecraft:speed` 
+    - `duration`: The time (in ticks) the status effect will be applied for. OPTIONAL: defaults to 20 if not specified
+    - `amplifier`: The amplifier of the status effect
+
+## Scaling Attribute Modifier
+
+The scaling attribute modifier applies an attribute modifier that scales with the entity's temperature
+
+### Config JSON format
+If the type is `thermoo:scaling_attribute_modifier`, the `config` has the following format:
+
+* `scale`: Float, the multiplier of the strength of the modifier against the temperature scale of the entity. OPTIONAL: defaults to 1 if not specified
+* `attribute_type`: Resource Location/Identifier of the attribute type to apply the modifier to
+* `modifier_uuid`: The string UUID of the modifier
+* `name`: The name of the modifier. OPTIONAL: defaults to the empty string if not specified
+* `operation`: Enum. How to apply the modifier. Must be one of `ADDITION`, `MULTIPLY_BASE`, or `MULTIPLY_TOTAL`. 
