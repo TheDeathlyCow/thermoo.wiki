@@ -1,1 +1,1 @@
-Temperature effects are data-driven ways of adding effects to temperature under certain conditions.
+Temperature effects are data-driven ways of adding effects to temperature under certain conditions. Some examples include damage, status effects, and attribute modifiers. They are used by both mods and datapacks. For mods, you should place your files in `src/main/resources/data/[modid]/thermoo/temperature_effects` and for datapacks, they should instead be placed in `[world]/datapacks/your_datapack/[namespace/thermoo/temperature_effects`.
