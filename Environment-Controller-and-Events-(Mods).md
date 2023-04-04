@@ -2,7 +2,7 @@ Now that we understand how temperature and wetness work, we can now move on to h
 
 # Environment Controller
 
-The Environment Controller is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, and block heating. Thermoo provides an implementation of this interface, which you can access through the field `EnvironmentController.INSTANCE`. However, you may of course use your own implementation. If you want the events to use your controller, you can update the default controller through the `EnvironmentManager`. However, Thermoo will provide its own implementation for you which can be configured through its config.
+The Environment Controller is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, and block heating. Thermoo provides an implementation of this interface, which you can access through the `EnvironmentManager`. A default implementation is provided by Thermoo which allows for configuration in the Thermoo Config. However, you may of course use your own implementation. If you want the events to use your controller, you can update the default controller through the `EnvironmentManager`. 
 
 # Events
 
