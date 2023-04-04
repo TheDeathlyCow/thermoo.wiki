@@ -1,0 +1,35 @@
+Now that we understand how temperature and wetness work, we can now move onto how the environment can affect the player through the `EnvironmentController` and the events.
+
+# Environment Controller
+
+The Environment Controller is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, and block heating. Thermoo provides an implementation of this interface, which you can access through the field `EnvironmentController.INSTANCE`. However, you may of course use your own implementation. If you want the events to use your controller, you can update the default controller through the `EnvironmentManager`. However, Thermoo will provide its own implementation for you which can be configured through its config.
+
+# Events
+
+Thermoo comes with several built-in events that can be used by mods to add their own passive temperature and soaking changes. However, it is important to note that listeners must declare that an initial change should be applied before Thermoo will apply it; and that if any listeners wish to apply the change, it will be applied once and only once. The first point is important because it means that features such as passive freezing will only be activated if requested by a mod. If another mod or datapack wishes to implement its own version of such a system through Thermoo, then Thermoo's default environmental controller will not interfere. 
+
+# Examples
+
+## Example: Enable the ticking of wetness
+
+Important: Your mod **MUST** implement a listener like this for **ALL** events if the changes are to be applied by Thermoo. If multiple mods set up listeners to apply the initial change, and they do so correctly, then the change will only be applied once for each invocation of the event.
+
+```java
+
+// Add listener to mod initializer
+public class ExampleMod implements ModInitializer {
+
+    @Override
+    public void onInitialize() {
+        LivingEntityEnvironmentEvents.TICK_IN_WET_LOCATION.register(
+                (controller, entity, result) ->  {
+                    // Tells Thermoo that the initial change should be applied. If this is never called, then the initial change will not be applied
+                    result.applyInitialChange(entity);
+                }
+        );
+    }
+
+}
+````
+
+
