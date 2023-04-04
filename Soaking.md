@@ -2,7 +2,7 @@ Similar to temperature, wetness is also a tracked attribute in Thermoo. Soakble 
 
 # Usage
 
-Wetness is most commonly used in conjunction with passive temperature changes. 
+Wetness is most commonly used in conjunction with passive temperature changes. When dealing with wetness, it is advised to use the method `Soakable#thermoo$getSoakedScale` over `Soakable#thermoo$getWetTicks` as it is scaled to the max wetness, and the individual units of wetness are an arbitrary unit without much meaning. An example of how wetness is used can be found in [Frostiful]()
 
 # Examples
 
