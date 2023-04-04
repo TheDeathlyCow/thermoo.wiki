@@ -28,5 +28,5 @@ int wet = entity.thermoo$getWetTicks();
 ```java
 LivingEntity entity; // source this from somwhere
 
-float scale = entity.thermoo$getSoakedScale();
+float scale = entity.thermoo$getSoakedScale(); // Returns percentage scale from 0-1 and clamped.
 ```
