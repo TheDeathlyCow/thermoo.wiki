@@ -39,4 +39,4 @@ public class ExampleMod implements ModInitializer {
 }
 ````
 
-
+**Next**: [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
