@@ -30,3 +30,6 @@ LivingEntity entity; // source this from somwhere
 
 float scale = entity.thermoo$getSoakedScale(); // Returns percentage scale from 0-1 and clamped.
 ```
+
+
+**Next:** [Environment Controller](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Attributes-(Mods))
