@@ -34,4 +34,5 @@ LivingEntity entity;
 entity.thermoo$addTemperature(10, HeatingModes.ACTIVE); // increases temperature by 10, but applies resistance
 ```
 
- 
+
+**Next:** [Soaking](https://github.com/TheDeathlyCow/thermoo/wiki/Soaking) 
