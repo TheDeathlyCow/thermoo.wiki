@@ -31,6 +31,4 @@ The following guides provide explanations and examples for using temperature in 
 5. [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
 6. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
 
-# Examples
 
-The best example of how to use Thermoo is provided by the mod [Frostiful](https://github.com/TheDeathlyCow/frostiful/), as it is made by me. It includes examples on how to apply temperature, how to listen to temperature-related events, how to use the datapack integrations, and how to display temperature to the player. However, if you have any questions feel free to ask on my [Discord](https://discord.gg/aqASuWebRU)
