@@ -1,4 +1,4 @@
-Now that we understand how temperature and wetness work, we can now move onto how the environment can affect the player through the `EnvironmentController` and the events.
+Now that we understand how temperature and wetness work, we can now move on to how the environment can affect the player through the `EnvironmentController` and the events.
 
 # Environment Controller
 
@@ -7,6 +7,13 @@ The Environment Controller is an interface that provides configuration and value
 # Events
 
 Thermoo comes with several built-in events that can be used by mods to add their own passive temperature and soaking changes. However, it is important to note that listeners must declare that an initial change should be applied before Thermoo will apply it; and that if any listeners wish to apply the change, it will be applied once and only once. The first point is important because it means that features such as passive freezing will only be activated if requested by a mod. If another mod or datapack wishes to implement its own version of such a system through Thermoo, then Thermoo's default environmental controller will not interfere. 
+
+Thermoo has the following events, for more details on each please refer to the javadoc:
+
+* `LivingEntityEnvironmentEvents.TICK_IN_HEATED_LOCATION`
+* `LivingEntityEnvironmentEvents.TICK_HEAT_EFFECTS`
+* `LivingEntityEnvironmentEvents.TICK_IN_WET_LOCATION`
+* `PlayerEnvironmentEvents.TICK_BIOME_TEMPERATURE_CHANGE`
 
 # Examples
 
