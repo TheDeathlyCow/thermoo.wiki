@@ -55,3 +55,8 @@ If the type is `thermoo:freeze_damage_legacy`, the `config` has the following fo
 
 * `amount`: The amount of freeze damage to apply
 * `damage_interval`: The number of ticks between pulses of damage
+
+
+# Examples
+
+The best examples of how to use these effects can be found in [Frostiful]()
