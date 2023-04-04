@@ -1,4 +1,4 @@
-In most cases, interactions with temperature will occur through a *change*. A 'temperature change' in Thermoo is just a literal amount of temperature added or removed from the current temperature of a `TemperatureAware`. However, whenever a change is applied it must be applied in one of three 'modes' of resistance - passive, active, and absolute. Each  
+In most cases, interactions with temperature will occur through a *change*. A 'temperature change' in Thermoo is just a literal amount of temperature added or removed from the current temperature of a `TemperatureAware`. However, whenever a change is applied it must be applied in one of three 'modes' of resistance - passive, active, and absolute. Each mode controls how and when resistances will be applied.
 
 ## Resistance
 
