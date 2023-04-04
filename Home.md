@@ -10,3 +10,6 @@ Thermoo can be used as an API for Fabric mods, see the [mod usage](https://githu
 
 Thermoo can be used with Datapacks without requiring clients to also use Thermoo. For details, see the [datapack usage](https://github.com/TheDeathlyCow/thermoo/wiki/Datapack-Usage) page.
 
+# Examples
+
+The best example of how to use Thermoo is provided by the mod [Frostiful](https://github.com/TheDeathlyCow/frostiful/), as it is made by me. It includes examples on how to apply temperature, how to listen to temperature-related events, how to use the datapack integrations, and how to display temperature to the player. However, if you have any questions feel free to ask on my [Discord](https://discord.gg/aqASuWebRU)
