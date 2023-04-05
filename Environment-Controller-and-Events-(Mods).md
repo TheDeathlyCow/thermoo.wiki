@@ -4,6 +4,8 @@ Now that we understand how temperature and wetness work, we can now move on to h
 
 The `EnvironmentController` is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, and block heating. The implementation of this interface can be accessed through the `EnvironmentManager`. A default implementation is provided by Thermoo which allows for configuration in the Thermoo Config. However, you may of course use your own implementation. If you want the events to use your own controller, you can update the default controller through the `EnvironmentManager`. However, this is not guaranteed to work if multiple mods change the default implementation of the controller, so do be careful when changing it! A log message is generated whenever the controller is updated, so be sure to check that if you're not sure your controller is working properly.
 
+A very important note is that the Environment Controller does nothing if no listeners are set up for its events. See below for details on that.
+
 # Events
 
 Thermoo comes with several built-in events that can be used by mods to add their own passive temperature and soaking changes. However, it is important to note that listeners must declare that an initial change should be applied before Thermoo will apply it; and that if any listeners wish to apply the change, it will be applied once and only once. The first point is important because it means that features such as passive freezing will only be activated if requested by a mod. If another mod or datapack wishes to implement its own version of such a system through Thermoo, then Thermoo's default environmental controller will not interfere. 
