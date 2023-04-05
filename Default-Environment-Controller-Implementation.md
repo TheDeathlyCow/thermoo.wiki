@@ -32,3 +32,13 @@ The formula for drying is as follows:
 ```
 drying = -(1 + block_light_level // 4)
 ```
+
+# Block Light
+
+Any source of artificial light (aka block light) provides warmth each tick per level of light according to the following formula:
+
+```
+warmth = warmth_per_light_level * (light_level - min_light_level_for_warmth)
+```
+
+warmth_per_light_level is configurable
