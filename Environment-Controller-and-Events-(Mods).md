@@ -39,4 +39,4 @@ public class ExampleMod implements ModInitializer {
 }
 ````
 
-That's it for the mod-specific guide. However, I'd also strongly reccomend checking out parts of the Datapack guide too, particularly [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks)) and [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks)), as they are likely to be highly relevant to your mod as well.
+That's it for the mod-specific guide. However, I'd also strongly recommend checking out parts of the Datapack guide too, particularly [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks)) and [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks)), as they are likely to be highly relevant to your mod as well.
