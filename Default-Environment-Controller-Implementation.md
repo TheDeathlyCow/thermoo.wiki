@@ -40,5 +40,3 @@ Any source of artificial light (aka block light) provides warmth each tick per l
 ```
 warmth = warmth_per_light_level * (light_level - min_light_level_for_warmth)
 ```
-
-warmth_per_light_level is configurable
