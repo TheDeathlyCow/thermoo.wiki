@@ -42,4 +42,28 @@ thermoo temperature get <target> scale [<scale>]
 
 The `scale` argument is an integer multiplier of the temperature scale of the entity, which is a percentage of how cold/warm they are, where -100% is maxiumum cold, and +100% is maximum hot. The result is the floor of the temperature scale of the `target` entity multiplied by `scale`. If `scale` is not specified then it will default to 100.
 
+## Set 
 
+```mcfunction
+thermoo temperature set <targets> <amount>
+```
+
+Sets the temperature of each entity specified by `targets` to the specified `amount`, clamping between the target's minimum and maximum temperature.
+
+Result: The sum of all amounts successfully added. 
+
+## Add and remove
+
+```mcfunction
+thermoo temperature (add|remove) <targets> <amount> [<mode>]
+```
+
+Adds or removes the specified `amount` of temperature to the `target`'s current temperature, clamped between their min and max temperature. The change is applied in the specified `mode`. 
+
+The `mode` specified how and when thermal resistances should be applied. By default, if not specified it will be treated as `absolute`. The modes are as follows:
+
+* `absolute`: No resistance will be applied
+* `active`: Resistance will always be applied
+* `passive`: Only applies thermal resistance when the target is currently in the relevant temperature range. For example, cold resistance is only applied to targets that are cold; and heat resistance only to targets that are warm.
+
+Result: The sum of the amounts successfully added or removed before resistance is applied. If removing, the result will be negative. 
