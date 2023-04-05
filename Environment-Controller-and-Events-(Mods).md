@@ -39,6 +39,11 @@ public class ExampleMod implements ModInitializer {
     }
 
 }
-````
+```
+
+# The Default implementation
+
+Thermoo provides a default implementation of the Environment Controller, to allow for its many many different values to be tweaked by mod pack authors and players. Detailed information on each part of the config can be found on the [config page](https://github.com/TheDeathlyCow/thermoo/wiki/Config)
+
 
 That's it for the mod-specific guide. However, I'd also strongly recommend checking out parts of the Datapack guide too, particularly [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks)) and [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks)), as they are likely to be highly relevant to your mod as well.
