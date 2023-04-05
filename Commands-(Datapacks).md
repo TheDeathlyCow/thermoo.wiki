@@ -67,3 +67,5 @@ The `mode` specified how and when thermal resistances should be applied. By defa
 * `passive`: Only applies thermal resistance when the target is currently in the relevant temperature range. For example, cold resistance is only applied to targets that are cold; and heat resistance only to targets that are warm.
 
 Result: The sum of the amounts successfully added or removed before resistance is applied. If removing, the result will be negative. 
+
+**Next:** [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
