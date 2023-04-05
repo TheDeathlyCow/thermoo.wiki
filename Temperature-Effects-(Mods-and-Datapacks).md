@@ -56,7 +56,10 @@ If the type is `thermoo:freeze_damage_legacy`, the `config` has the following fo
 * `amount`: The amount of freeze damage to apply
 * `damage_interval`: The number of ticks between pulses of damage
 
+# Defining Custom effects (Mods only!)
+
+You can easily define your own custom temperature effects by extending the class `TemperatureEffect` and then registering an instance into the custom registry `ThermooRegistries.TEMPERATURE_EFFECTS`. You can also reuse some temperature effects such as the `LegacyDamageTemperatureEffect` if you wish to create variants of it for other forms of damage (e.g. burn damage). 
 
 # Examples
 
-The best examples of how to use these effects can be found in [Frostiful]()
+The best examples of how to use these effects can be found in [Frostiful](https://github.com/TheDeathlyCow/frostiful/)
