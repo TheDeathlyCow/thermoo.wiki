@@ -8,7 +8,7 @@ Temperature is also *bounded*: it has a minimum and maximum amount determined by
 
 # Resistances
 
-A common way that temperature is applied is through a *change* - the adding or removing of an amount of temperature. The attributes of Frost- and Heat Resistance both control how temperature changes are, as the name implies, resisted. Frost Resistance deals with *negative* changes in temperature, while Heat Resistance deals with *positive* changes in temperature. 
+A common way that temperature is applied is through a *change* - the adding or removing of an amount of temperature. The attributes of Frost- and Heat Resistance both control how temperature changes are, as the name implies, resisted. Frost Resistance (`thermoo:generic.frost_resistance`) deals with *negative* changes in temperature, while Heat Resistance (`thermoo:generic.heat_resistance`) deals with *positive* changes in temperature. 
 
 The next section details the different 'modes' of heat change that determine when to apply resistance. However, here it's important to clarify exactly how resistance is applied. Resistance in Thermoo is implemented in a somewhat weird way: resistance is a percentage value between 0 and 10, where a value of 0 corresponds to 0% resistance and a value of 10 corresponds to 100% resistance.
 
