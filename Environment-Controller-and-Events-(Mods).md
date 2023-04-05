@@ -2,7 +2,7 @@ Now that we understand how temperature and wetness work, we can now move on to h
 
 # Environment Controller
 
-The `EnvironmentController` is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, and block heating. The implementation of this interface can be accessed through the `EnvironmentManager`. A default implementation is provided by Thermoo which allows for configuration in the Thermoo Config. However, you may of course use your own implementation. If you want the events to use your own controller, you can update the default controller through the `EnvironmentManager`. 
+The `EnvironmentController` is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, and block heating. The implementation of this interface can be accessed through the `EnvironmentManager`. A default implementation is provided by Thermoo which allows for configuration in the Thermoo Config. However, you may of course use your own implementation. If you want the events to use your own controller, you can update the default controller through the `EnvironmentManager`. However, this is not guaranteed to work if multiple mods change the default implementation of the controller, so do be careful when changing it! 
 
 # Events
 
