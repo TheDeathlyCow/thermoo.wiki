@@ -23,7 +23,8 @@ Thermoo has the following events, for more details on each please refer to the j
 
 ## Example: Enable the ticking of wetness
 
-Important: Your mod **MUST** implement a listener like this for **ALL** events if the changes are to be applied by Thermoo. If multiple mods set up listeners to apply the initial change, and they do so correctly, then the change will only be applied once for each invocation of the event.
+Important: Your mod **MUST** implement a listener like this for **ALL** events if the changes are to be applied by Thermoo. If multiple mods set up listeners to apply the initial change, and they do so correctly, then the change will only be applied once for each invocation of the event. An example of this done for all events can be found in the [test mod](https://github.com/TheDeathlyCow/thermoo/blob/main/src/testmod/java/com/github/thedeathlycow/thermoo/testmod/ThermooTestMod.java)
+
 
 ```java
 
