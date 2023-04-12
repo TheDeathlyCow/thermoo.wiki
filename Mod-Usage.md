@@ -18,7 +18,7 @@ dependencies {
 }
 ```
 
-Replace 'VERSION' with the version you want to use. See the available versions on [Jitpack](https://jitpack.io/#TheDeathlyCow/thermoo)
+Replace 'VERSION' with the version you want to use. For example, `v1.4`. See the available versions on [Jitpack](https://jitpack.io/#TheDeathlyCow/thermoo)
 
 # Usage 
 
