@@ -44,6 +44,39 @@ public class ExampleMod implements ModInitializer {
 }
 ```
 
+## Example: Mocking Environment Controller for `@GameTest`s 
+
+You can create custom environment controllers for use in tests, to prevent some mechanics (such as passive freezing) from interfering with your other tests, but still retain other functionality, like so:
+
+```java
+    @BeforeBatch(batchId = "myTests")
+    public void mockController(ServerWorld serverWorld) {
+        EnvironmentManager.INSTANCE.setController(
+                new EnvironmentControllerImpl() {
+                    @Override
+                    public int getLocalTemperatureChange(World world, BlockPos pos) {
+                        return 0;
+                    }
+
+                    @Override
+                    public int getHeatAtLocation(World world, BlockPos pos) {
+                        return 0;
+                    }
+
+                    @Override
+                    public int getOnFireWarmthRate(LivingEntity entity) {
+                        return 0;
+                    }
+                }
+        );
+    }
+
+    @AfterBatch(batchId = "myTests")
+    public void resetController(ServerWorld serverWorld) {
+        EnvironmentManager.INSTANCE.setController(new EnvironmentControllerImpl());
+    }
+```
+
 # The Default implementation
 
 Thermoo provides a default implementation of the Environment Controller, to allow for its many many different values to be tweaked by mod pack authors and players. Detailed information on each part of the config can be found on the [config page](https://github.com/TheDeathlyCow/thermoo/wiki/Config)
