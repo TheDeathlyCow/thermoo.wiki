@@ -31,4 +31,11 @@ The following guides provide explanations and examples for using temperature in 
 5. [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
 6. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
 
+# FAQ
+
+## How does Powder Snow freezing work with Thermoo?
+
+It doesn't. How to reconcile the (rather limited) vanilla temperature system added through Powder Snow is left to you to figure out for your own mod's needs. 
+
+One solution is to simply disable Powder Snow freezing and convert all temperature changes to a Thermoo temperature change. Frostiful provides example code mixins for how to do this: https://github.com/TheDeathlyCow/frostiful/tree/0.5.3/src/main/java/com/github/thedeathlycow/frostiful/mixins/powder_snow_effects
 
