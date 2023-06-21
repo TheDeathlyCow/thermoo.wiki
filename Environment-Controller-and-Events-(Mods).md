@@ -44,42 +44,51 @@ public class ExampleMod implements ModInitializer {
 }
 ```
 
+# The Default implementation
+
+Thermoo provides a default implementation of the Environment Controller, to allow for its many many different values to be tweaked by mod pack authors and players. Detailed information on each part of the config can be found on the [config page](https://github.com/TheDeathlyCow/thermoo/wiki/Config)
+
+# Extending the Controller
+
+The EnvironmentController implements a decorator pattern that allows for mods to apply their own changes to it dynamically. If you want to add your own functionality to the environment controller, you must extend `EnvironmentControllerDecorator` and write your changes there. Then you register your decorator using `EnvironmentManager#addController`, with the constructor passed as the argument. For example, `EnvironmentManager.INSTANCE.addController(MyControllerDecorator::new)`
+
+UML Class diagram of Environment contoller decorator:
+![UML Class diagram of Environment contoller decorator](https://github.com/TheDeathlyCow/thermoo/blob/main/docs/environment-controller.svg)
+
 ## Example: Mocking Environment Controller for `@GameTest`s 
 
 You can create custom environment controllers for use in tests, to prevent some mechanics (such as passive freezing) from interfering with your other tests, but still retain other functionality, like so:
 
 ```java
-    @BeforeBatch(batchId = "myTests")
+    @BeforeBatch(batchId = "hotFloorTests")
     public void mockController(ServerWorld serverWorld) {
-        EnvironmentManager.INSTANCE.setController(
-                new EnvironmentControllerImpl() {
-                    @Override
-                    public int getLocalTemperatureChange(World world, BlockPos pos) {
-                        return 0;
-                    }
+        EnvironmentManager.INSTANCE.addController(
+                controller ->
+                        new EnvironmentControllerDecorator(controller) {
+                            @Override
+                            public int getLocalTemperatureChange(World world, BlockPos pos) {
+                                return 0;
+                            }
 
-                    @Override
-                    public int getHeatAtLocation(World world, BlockPos pos) {
-                        return 0;
-                    }
+                            @Override
+                            public int getHeatAtLocation(World world, BlockPos pos) {
+                                return 0;
+                            }
 
-                    @Override
-                    public int getOnFireWarmthRate(LivingEntity entity) {
-                        return 0;
-                    }
-                }
+                            @Override
+                            public int getOnFireWarmthRate(LivingEntity entity) {
+                                return 0;
+                            }
+                        }
         );
     }
 
-    @AfterBatch(batchId = "myTests")
+    @AfterBatch(batchId = "hotFloorTests")
     public void resetController(ServerWorld serverWorld) {
-        EnvironmentManager.INSTANCE.setController(new EnvironmentControllerImpl());
+        EnvironmentManager.INSTANCE.peelController();
     }
+
 ```
-
-# The Default implementation
-
-Thermoo provides a default implementation of the Environment Controller, to allow for its many many different values to be tweaked by mod pack authors and players. Detailed information on each part of the config can be found on the [config page](https://github.com/TheDeathlyCow/thermoo/wiki/Config)
 
 
 That's it for the mod-specific guide. However, I'd also strongly recommend checking out parts of the Datapack guide too, particularly [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks)) and [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks)), as they are likely to be highly relevant to your mod as well.
