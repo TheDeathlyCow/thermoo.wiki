@@ -62,6 +62,7 @@ You can create custom environment controllers for use in tests, to prevent some 
 ```java
     @BeforeBatch(batchId = "hotFloorTests")
     public void mockController(ServerWorld serverWorld) {
+        // Decorates the current controller with a new anonymously-implemented mock controller 
         EnvironmentManager.INSTANCE.addController(
                 controller ->
                         new EnvironmentControllerDecorator(controller) {
