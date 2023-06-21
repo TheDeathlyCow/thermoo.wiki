@@ -85,6 +85,7 @@ You can create custom environment controllers for use in tests, to prevent some 
 
     @AfterBatch(batchId = "hotFloorTests")
     public void resetController(ServerWorld serverWorld) {
+        // Removes the last controller added (in our case, the mock controller)
         EnvironmentManager.INSTANCE.peelController();
     }
 
