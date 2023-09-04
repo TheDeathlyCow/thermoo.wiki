@@ -17,19 +17,31 @@ By default, all attributes have a base value of 0. If you wish to set a differen
 ### Example: Overriding the Minimum Temperature of Players
 
 ```java
-@Mixin(PlayerEntity.class)
-public abstract class PlayerEntityMixin {
 
-    @Inject(
-            method = "createPlayerAttributes",
-            at = @At("TAIL")
-    )
-    private static void overrideDefaultMinimumTemperatureValue(CallbackInfoReturnable<DefaultAttributeContainer.Builder> cir) {
-        DefaultAttributeContainer.Builder attributeBuilder = cir.getReturnValue(); // get attribute builder
-        attributeBuilder.add(ThermooAttributes.MIN_TEMPERATURE, 45.0d); // override the default value
+// This is explained more on the controller page, but left here for your convenient reference
+public class AttributeController extends EnvironmentControllerDecorator {
+    private static final double BASE_MIN_TEMPERATURE = 40;
+
+    public AttributeController(EnvironmentController controller) {
+        super(controller);
     }
-    
+
+    @Override
+    public double getBaseValueForAttribute(EntityAttribute attribute, LivingEntity entity) {
+        double base = controller.getBaseValueForAttribute(attribute, entity);
+
+        if (base != 0) {
+            return base;
+        }
+
+        if (attribute == ThermooAttributes.MIN_TEMPERATURE) {
+            base = BASE_MIN_TEMPERATURE;
+        }
+
+        return base;
+    }
 }
+
 ```
 
 ### Example: Get the Resistances of an Entity
