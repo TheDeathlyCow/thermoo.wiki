@@ -4,11 +4,13 @@ Thermoo provides four attributes related to temperature, two for each 'form' of 
 
 The minimum and maximum temperature attributes set the temperature bounds for a `TemperatureAware` entity, and control the result of `LivingEntity#thermoo$getMinTemperature` and `Living#thermoo$getMaxTemperature` respectively. More specifically, the value of the bound is 140 times the sum total value of the attribute (base + all modifiers). The reason why 140 was chosen specifically, was because 140 is the vanilla maximum value of the `TicksFrozen` data piece that is associated with powder snow, so you can think of these bounds as being some multiple of the maximum freezing of powder snow.
 
-The base value for both of these attributes is `40.0`. However, you may wish to override these values for specific entities. This, unfortunately, has to be done with a mixin for the specific entity class you wish to override for.
-
 ## Resistances
 
 The attributes of Frost- and Heat Resistance both control how temperature changes (applied with `TemperatureAware#thermoo$addTemperature`) are, as the name implies, resisted. Frost Resistance deals with *negative* changes in temperature, while Heat Resistance deals with *positive* changes in temperature. Frost and Heat Resistance control the return value of `TemperautreAware#thermoo$getColdResistance` and `TemperatureAware#thermoo$getHeatResistance`, respectively. More about how resistance works can be found in the next section. 
+
+## Setting the base values for these attributes
+
+By default, all attributes have a base value of 0. If you wish to set a different value for this, you will need to set a value with the method `EnvironmentController#getBaseValueForAttribute(EntityAttribute, LivingEntity)`. We will see more about the environment controller later, though you can read about it right now [here](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods)). Note that the `EntityAttribute` argument will only ever be one of Thermoo's (generic) attributes, and does not apply generally to all entity attributes. 
 
 ## Examples
 
