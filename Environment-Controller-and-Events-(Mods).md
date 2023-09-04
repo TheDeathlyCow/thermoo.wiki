@@ -88,7 +88,7 @@ You can create custom environment controllers for use in tests, to prevent some 
                             }
 
                             @Override
-                            public int getOnFireWarmthRate(LivingEntity entity) {
+                            public int getTemperatureEffectsChange(LivingEntity entity) {
                                 return 0;
                             }
                         }
