@@ -23,6 +23,10 @@ UML Class diagram of Environment contoller decorator:
 
 As an alternative to event registration, you can directly register a controller with `EnvironmentManager#addController`. However, be careful with this as controllers are destroyed and reinitialized whenever the server stops and starts. In general, it is better to use the initialization event, though `addController()` can still be useful in cases where you want to temporarily add a controller and then remove it again with `EnvironmentManager#peelController`, such as mocking out some features of temperature in game tests. 
 
+# Events
+
+The only other event as of writing is the `CAN_APPLY_PASSIVE_TEMPERATURE_CHANGE` event in `PlayerEnvironmentEvents`. This event is used to check if a player can or cannot be subjected to a passive temperature change. If any listener returns `false`, all further processing is stopped and the result of the event will be `false`. In order for the event to be triggered, a non-zero temperature change must be computed by `EnvironmentController#getLocalTemperatureChange`.
+
 # Examples
 
 ## Example: Defining and registering a custom decorator
