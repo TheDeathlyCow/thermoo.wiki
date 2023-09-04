@@ -1,3 +1,5 @@
+# ⚠️ This page is outdated as of Thermoo v2.0.0, however, it is left up for posterity The new page can be found [here](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-%28Mods%29).
+
 Now that we understand how temperature and wetness work, we can now move on to how the environment can affect the player through the `EnvironmentController` and the events.
 
 # Environment Controller
