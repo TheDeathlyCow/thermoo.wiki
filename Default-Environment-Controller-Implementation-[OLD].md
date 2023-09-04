@@ -1,4 +1,4 @@
-
+# ⚠️ This feature was removed in Thermoo v2.0.0. However, it is left up for posterity. 
 Thermoo provides a default implementation of the [Environment Controller](), detailed here.
 
 # Biome Temperature
