@@ -45,7 +45,7 @@ public class MagmablockFloorDecorator extends EnvironmentControllerDecorator {
         if (state.isOf(Blocks.MAGMA_BLOCK)) {
             return 5;
         } else {
-            // Otherwise, fallback to base value
+            // Otherwise, fallback to base value. Note that the controller field has protected access in EnvironmentControllerDecorator.
             return controller.getFloorTemperature(entity, world, state, pos);
         }
     }
