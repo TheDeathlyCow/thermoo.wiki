@@ -1,3 +1,5 @@
+# ⚠️ This config was removed in Thermoo v2.0.0, but is left up for posterity
+
 The default environment controller of Thermoo is highly configurable. However, not all of the values in the config are properly bounded and so adjusting them to weird values may result in undocumented behaviour. Adjust the config at your own risk! 
 
 # Datapack Integration
