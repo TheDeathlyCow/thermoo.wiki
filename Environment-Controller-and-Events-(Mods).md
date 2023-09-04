@@ -4,6 +4,7 @@ Now that we understand how temperature and wetness work, we can now move on to h
 
 The `EnvironmentController` is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, block heating, and more. The implementation of this interface can be accessed through the `EnvironmentManager`. By default, all methods in the controller return `0`, `false`, or `null`. In order to get them to do anything, you will need to write your own *decorator* of the controller by extending the `EnvironmentControllerDecorator` class. Your implementation will then need to be registered through the `EnvironmentManager` in order to take effect.
 
+Individual methods are documented in their respective javadoc in the source.
 
 ## Extending the Controller
 
