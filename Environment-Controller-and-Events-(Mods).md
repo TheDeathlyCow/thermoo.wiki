@@ -56,7 +56,8 @@ public class ExampleMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
-         // ... other registration logic
+         // ... other initialization logic
+         // Register in the default phase
          EnvironmentControllerInitializeEvent.EVENT.register(MagmablockFloorDecorator::new);
          // Alternatively: register in the modify phase
          EnvironmentControllerInitializeEvent.EVENT.register(EnvironmentControllerInitializeEvent.MODIFY_PHASE, MagmablockFloorDecorator::new);
