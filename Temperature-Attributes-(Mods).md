@@ -30,10 +30,6 @@ public class AttributeController extends EnvironmentControllerDecorator {
     public double getBaseValueForAttribute(EntityAttribute attribute, LivingEntity entity) {
         double base = controller.getBaseValueForAttribute(attribute, entity);
 
-        if (base != 0) {
-            return base;
-        }
-
         if (attribute == ThermooAttributes.MIN_TEMPERATURE) {
             base = BASE_MIN_TEMPERATURE;
         }
