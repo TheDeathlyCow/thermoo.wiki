@@ -14,7 +14,7 @@ By default, all attributes have a base value of 0. If you wish to set a differen
 
 ## Examples
 
-### Example: Overriding the Minimum Temperature of Players
+### Example: Setting a base Minimum Temperature for all living entities
 
 ```java
 
