@@ -46,9 +46,19 @@ If the type is `thermoo:scaling_attribute_modifier`, the `config` has the follow
 * `name`: The name of the modifier. OPTIONAL: defaults to the empty string if not specified
 * `operation`: Enum. How to apply the modifier. Must be one of `ADDITION`, `MULTIPLY_BASE`, or `MULTIPLY_TOTAL`. 
 
+## Damage
+
+Applies damage to the entity in regular intervals, or "pulses". 
+
+### Config JSON format
+
+* `amount`: Integer, the amount of damage to apply on each pulse
+* `damage_interval`: Integer, the number of ticks between each damage pulse
+* `damage_type`: String Resource Location/Identifier, the damage type to apply to the entity.
+
 ## Freeze Damage Legacy
 
-The freeze damage legacy affect will apply freeze damage every few ticks to entities when they match the predicate. This is called "legacy" because in 1.19.4, the way damage is applied is changed to be data-driven. This effect hard codes freeze damage rather than allowing for arbitrary damage types. 
+The freeze damage legacy affect will apply freeze damage every few ticks to entities when they match the predicate. This is called "legacy" because in 1.19.4, the way damage is applied is changed to be data-driven. This effect hard codes freeze damage rather than allowing for arbitrary damage types. This effect is deprecated in 1.19.4+, but is kept for posterity. 
 
 ### Config JSON format
 
