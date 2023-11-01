@@ -52,6 +52,8 @@ Applies damage to the entity in regular intervals, or "pulses".
 
 ### Config JSON format
 
+If the type is `thermoo:damage`, the `config` has the following format:
+
 * `amount`: Integer, the amount of damage to apply on each pulse
 * `damage_interval`: Integer, the number of ticks between each damage pulse
 * `damage_type`: String Resource Location/Identifier, the damage type to apply to the entity.
