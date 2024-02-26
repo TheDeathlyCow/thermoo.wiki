@@ -17,3 +17,9 @@ Thermoo can be used with Datapacks without requiring clients to also use Thermoo
 # Examples
 
 The best example of how to use Thermoo is provided by the mod [Frostiful](https://github.com/TheDeathlyCow/frostiful/), as it is made by me. It includes examples on how to apply temperature, how to listen to temperature-related events, how to use the datapack integrations, and how to display temperature to the player. However, if you have any questions feel free to ask on my [Discord](https://discord.gg/aqASuWebRU)
+
+# Requires Thermoo Badge
+
+Feel free to add this to your mod page if you use Thermoo: `https://i.imgur.com/MjlOmH0.png`
+
+![Requires Thermoo Badge](https://i.imgur.com/MjlOmH0.png)
