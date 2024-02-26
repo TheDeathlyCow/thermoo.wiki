@@ -21,5 +21,4 @@ The best example of how to use Thermoo is provided by the mod [Frostiful](https:
 # Requires Thermoo Badge
 
 Feel free to add this to your mod page if you use Thermoo: `https://i.imgur.com/MjlOmH0.png`
-
-![Requires Thermoo Badge](https://i.imgur.com/MjlOmH0.png)
+<img src="https://i.imgur.com/MjlOmH0.png" alt="Requires Thermoo badge" width=33%/>
