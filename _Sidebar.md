@@ -2,7 +2,7 @@
 
 * [Home](./)
 
-## Mod Usage 
+## [Mod Usage](./Mod-Usage)
 
 1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Mods))
 2. [Temperature Attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Attributes-(Mods))
@@ -17,7 +17,7 @@
 2. [Seasons Integration API](./Seasons-Integration-API)
 3. [Heart Overlay API](./Status-Bar-Overlay-API)
 
-## Datapack Usage
+## [Datapack Usage](./Datapack-Usage)
 
 1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks))
 2. [Commmands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
