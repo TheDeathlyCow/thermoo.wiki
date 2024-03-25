@@ -11,13 +11,14 @@
 
 ### Extra APIs 
 
-1. [Temperature Unit API](./Temperature-Unit-API)
-2. [Seasons Integration API](./Seasons-Integration-API)
-3. [Status Bar Overlay API](./Status-Bar-Overlay-API)
+* [Temperature Unit API](./Temperature-Unit-API)
+* [Seasons Integration API](./Seasons-Integration-API)
+* [Status Bar Overlay API](./Status-Bar-Overlay-API)
 
 ## 📦 [Datapack Usage](./Datapack-Usage)
 
 1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks))
 2. [Commmands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
 3. [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
-3. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
+4. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
+5. [Item Attribute Modifiers (Experimental)](./Item-Attribute-Modifiers)
