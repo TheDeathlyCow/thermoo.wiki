@@ -16,13 +16,7 @@ The resistance applied to a temperature change depends on the temperature change
 
 # How to work with it
 
-As temperature is stored in the NBT data of entities, you can retrieve it using the following command:
+As temperature is stored in the NBT data of entities using [Cardinal Components](https://modrinth.com/mod/cardinal-components-api). However, this is neither a stable nor efficient way of accessing temperature. Instead, it is preferred to use the command `/thermoo temperature`, as detailed in the next section.
 
-```mcfunction
-data get entity @s Thermoo.Temperature
-```
-
-However, as it is stored in NBT data, this is of course quite inefficient and cannot be modified on players in this manner. Instead, it is preferred to use the command `/thermoo temperature`, as detailed in the next section.
-
-**Next:** [Commands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
+➡️ **Next:** [Commands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
  
