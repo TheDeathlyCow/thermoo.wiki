@@ -83,7 +83,7 @@ If the type is `thermoo:sequence`, the `config` has the following format:
 
 # Defining Custom effects (Mods only!)
 
-You can easily define your own custom temperature effects by extending the class `TemperatureEffect` and then registering an instance into the custom registry `ThermooRegistries.TEMPERATURE_EFFECTS`. You can also reuse some temperature effects such as the `LegacyDamageTemperatureEffect` if you wish to create variants of it for other forms of damage (e.g. burn damage). 
+You can easily define your own custom temperature effects by extending the class `TemperatureEffect` and then registering an instance into the custom registry `ThermooRegistries.TEMPERATURE_EFFECTS`. You can also reuse some temperature effects such as the `LegacyDamageTemperatureEffect` if you wish to create variants of it for other forms of damage (e.g. burn damage). Scorchful does this to create sound temperature effect, which you can see [here](https://github.com/TheDeathlyCow/scorchful/blob/main/src/main/java/com/github/thedeathlycow/scorchful/temperature/SoundTemperatureEffect.java)
 
 # Examples
 
