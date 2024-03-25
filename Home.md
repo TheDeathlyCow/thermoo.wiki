@@ -6,13 +6,9 @@ Thermoo is a library mod, and as such by itself will not have few, if any gamepl
 
 # 💻 For Developers
 
-## 🔧 For Fabric and Quilt Mods
+* 🔧 For Fabric and Quilt Mods: Thermoo can be used as an API for Fabric mods, see the [mod usage](https://github.com/TheDeathlyCow/thermoo/wiki/Mod-Usage) page for details.
 
-Thermoo can be used as an API for Fabric mods, see the [mod usage](https://github.com/TheDeathlyCow/thermoo/wiki/Mod-Usage) page for details.
-
-## 📦 For Datapacks
-
-Thermoo can be used with Datapacks without requiring clients to also use Thermoo. For details, see the [datapack usage](https://github.com/TheDeathlyCow/thermoo/wiki/Datapack-Usage) page.
+* 📦 For Datapacks: Thermoo can be used with Datapacks without requiring clients to also use Thermoo. For details, see the [datapack usage](https://github.com/TheDeathlyCow/thermoo/wiki/Datapack-Usage) page.
 
 # Examples
 
