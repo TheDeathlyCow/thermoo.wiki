@@ -1,0 +1,28 @@
+## Home 
+
+* [Home](./)
+
+## Mod Usage 
+
+1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Mods))
+2. [Temperature Attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Attributes-(Mods))
+3. [Temperature Changes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Changes-(Mods))
+4. [Soaking](https://github.com/TheDeathlyCow/thermoo/wiki/Soaking-(Mods))
+5. [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
+6. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
+
+### Extra APIs 
+
+1. [Temperature Unit API](./Temperature-Unit-API)
+2. [Seasons Integration API](./Seasons-Integration-API)
+3. [Heart Overlay API](./Status-Bar-Overlay-API)
+
+## Datapack Usage
+
+
+# Usage
+
+1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks))
+2. [Commmands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
+3. [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
+3. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
