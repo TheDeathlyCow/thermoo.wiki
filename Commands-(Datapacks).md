@@ -1,5 +1,4 @@
-Thermoo has a number of commands that are subcommands of `/thermoo`. Commands all return translated messages, so as of 1.19.2 if you use this without the client-side installation on a server, you will receive translation codes rather than proper messages. This is normal and expected. 
-
+All commands in Thermoo are subcommands of `/thermoo`. Commands all print translated messages to chat, but come with fallbacks to US English.
 
 # Environment
 
@@ -68,4 +67,4 @@ The `mode` specified how and when thermal resistances should be applied. By defa
 
 Result: The sum of the amounts successfully added or removed before resistance is applied. If removing, the result will be negative. 
 
-**Next:** [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
+➡️ **Next:** [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
