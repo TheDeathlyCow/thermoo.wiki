@@ -87,4 +87,4 @@ You can easily define your own custom temperature effects by extending the class
 
 # Examples
 
-The best examples of how to use these effects can be found in [Frostiful](https://github.com/TheDeathlyCow/frostiful/tree/main/src/main/resources/data/frostiful/thermoo/temperature_effects)
+The best examples of how to use these effects can be found in [Frostiful](https://github.com/TheDeathlyCow/frostiful/tree/main/src/main/resources/data/frostiful/thermoo/temperature_effects) and [Scorchful](https://github.com/TheDeathlyCow/scorchful/tree/main/src/main/resources/data/scorchful/thermoo/temperature_effects)
