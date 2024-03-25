@@ -8,7 +8,7 @@ The resistance applied to a temperature change depends on the temperature change
 
 ## Heating Modes
 
-The three different moves of temperature change - passive, active, and absolute - affect *when* the respective resistance of the change is applied. These modes are contained in the API enum `HeatingModes` and implement the `HeatingMode` interface. 
+The three different moves of temperature change - passive, active, and absolute - affect *when* the respective resistance of the change is applied. These modes are contained in the API enum `HeatingModes` and implement the `HeatingMode` interface. The gist of these mods is that absolute temperature changes are for debugging or commands; active temperature changes are from well defined sources like Powder Snow, Freezing Arrows, or fire balls; and passive changes are from exposure to the environment around you. 
 
 Absolute temperature changes are the most simple - they do not apply any resistance at all, ever. This is actually the default mode of temperature change. For example, if you call `entity.thermoo$addTemperature(10)` that change will be applied with the absolute heating mode. This is mostly useful in the context of commands or debugging, where you want to apply an absolute change and probably not very useful for most gameplay usages.
 
