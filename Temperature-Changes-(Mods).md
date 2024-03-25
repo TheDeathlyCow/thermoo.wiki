@@ -35,4 +35,4 @@ entity.thermoo$addTemperature(10, HeatingModes.ACTIVE); // increases temperature
 ```
 
 
-**Next:** [Soaking](https://github.com/TheDeathlyCow/thermoo/wiki/Soaking-(Mods)) 
+➡️ **Next:** [Soaking](https://github.com/TheDeathlyCow/thermoo/wiki/Soaking-(Mods)) 
