@@ -31,7 +31,7 @@ The following guides provide explanations and examples for using temperature in 
 5. [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
 6. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
 
-Extra APIs 
+## Extra APIs 
 
 These are extra APIs, primarily meant to promote integration with other mods:
 
