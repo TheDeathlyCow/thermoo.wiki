@@ -1,16 +1,16 @@
 Thermoo is a temperature library mod for Minecraft, targeting the Fabric and Quilt ecosystems. It is meant to help provide compatibility between mods and datapacks that use temperature as a core mechanic, such as Frostiful or Scorchful. Using this mod on its own will have no gameplay or visual effects.
 
-# For Players
+# 🎮 For Players
 
 Thermoo is a library mod, and as such by itself will not have few, if any gameplay effects. For mods that use Thermoo see [Frostiful](https://github.com/TheDeathlyCow/frostiful/wiki) and [Scorchful](https://github.com/TheDeathlyCow/scorchful/wiki)
 
-# For Developers
+# 💻 For Developers
 
-## For Fabric and Quilt Mods
+## 🔧 For Fabric and Quilt Mods
 
 Thermoo can be used as an API for Fabric mods, see the [mod usage](https://github.com/TheDeathlyCow/thermoo/wiki/Mod-Usage) page for details.
 
-## For Datapacks
+## 📦 For Datapacks
 
 Thermoo can be used with Datapacks without requiring clients to also use Thermoo. For details, see the [datapack usage](https://github.com/TheDeathlyCow/thermoo/wiki/Datapack-Usage) page.
 
