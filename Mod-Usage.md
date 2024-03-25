@@ -37,7 +37,7 @@ These are extra APIs, primarily meant to promote integration with other mods:
 
 1. [Temperature Unit API](./Temperature-Unit-API)
 2. [Seasons Integration API](./Seasons-Integration-API)
-3. [Heart Overlay API](./Heart-Overlay-API)
+3. [Heart Overlay API](./Status-Bar-Overlay-API)
 
 # FAQ
 
