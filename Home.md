@@ -6,7 +6,7 @@ Thermoo is a library mod, and as such by itself will not have any gameplay effec
 
 # For Developers
 
-## For Fabric Mods
+## For Fabric and Quilt Mods
 
 Thermoo can be used as an API for Fabric mods, see the [mod usage](https://github.com/TheDeathlyCow/thermoo/wiki/Mod-Usage) page for details.
 
