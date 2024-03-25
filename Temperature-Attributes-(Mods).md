@@ -1,4 +1,4 @@
-Thermoo provides four attributes related to temperature, two for each 'form' of temperature (heating/cooling). They are Minimum Temperature (`thermoo:generic.min_temperature`), Maximum Temperature (`thermoo:generic.max_temperature`), Frost Resistance (`thermoo:generic.frost_resistance`), and Heat Resistance (`thermoo:generic.heat_resistance`). 
+Thermoo provides four attributes related to temperature, two for each 'form' of temperature (cooling/heating). They are Minimum Temperature (`thermoo:generic.min_temperature`), Maximum Temperature (`thermoo:generic.max_temperature`), Frost Resistance (`thermoo:generic.frost_resistance`), and Heat Resistance (`thermoo:generic.heat_resistance`). 
 
 ## Minimum and Maximum
 
@@ -49,4 +49,4 @@ double coldResistance = entity.thermoo$getColdResistance(); // get cold (or fros
 double heatResistance = entity.thermoo$getHeatResistance(); // get heat resistance
 ```
 
-**Next:** [Temperature Changes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Changes-%28Mods%29)
+➡️ **Next:** [Temperature Changes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Changes-%28Mods%29)
