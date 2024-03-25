@@ -4,11 +4,11 @@ Temperature effects are data-driven ways of adding effects to temperature under 
 
 Temperature effects come in the following JSON format:
 
-* `type`: Resource location/Identifier of the type. By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:scaling_attribute_modifier`, and `thermoo:freeze_damage_legacy`
+* `type`: Resource location/Identifier of the type (see below). By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:scaling_attribute_modifier`, and `thermoo:freeze_damage_legacy`
 * `entity`: A [datapack predicate](https://minecraft.fandom.com/wiki/Predicate). OPTIONAL: If not specified, treated as always evaluating to `true`. 
 * `entity_type`: Resource location/Identifier of an entity type, for example `minecraft:player` or `frostiful:frostologer`. Only ticks the effect for that entity type. Is generally more efficient than using a predicate, as the effect won't be ticked at all for other types. OPTIONAL: Defaults to `null`, which ticks the effect for all entity types.
 * `temperature_scale_range`: An int provider that specifies at what temperature *scales* the effect should apply on. Note that the scale is a percentage from 0-1, not their actual temperature value. OPTIONAL: will accept any temperature scale if not specified
-* `config`: A JSON compound, format dependent on `type`
+* `config`: A JSON compound. Its form is dependent on the value of `type`
 
 # Temperature Effect Types
 
@@ -18,7 +18,7 @@ The empty temperature effect, as the name implies, does nothing. It is primarily
 
 ### Config JSON format
 
-If the `type` is `thermoo:empty`, the `config` can be left as an empty object. Note that it must still be specified! 
+If the `type` is `thermoo:empty`, the `config` can be left as an empty object. Note that it must still be specified!
 
 ## Status Effect
 
@@ -68,6 +68,18 @@ If the type is `thermoo:freeze_damage_legacy`, the `config` has the following fo
 
 * `amount`: The amount of freeze damage to apply
 * `damage_interval`: The number of ticks between pulses of damage
+
+## Sequence 
+
+A meta-temperature effect that can be used to apply several other child effects in sequence. The child effects will only apply if the parent effect can be applied as well. This is useful when you have many different effects that should apply under the same conditions. 
+
+Note: For child effects, there is not much additional performance gain from the `entity_type` field - but it will still function identically. 
+
+### Config JSON format
+
+If the type is `thermoo:sequence`, the `config` has the following format:
+
+* `children`: An inline list of other temperature effects. 
 
 # Defining Custom effects (Mods only!)
 
