@@ -2,7 +2,7 @@ Now that we understand how temperature and wetness work, we can now move on to h
 
 # Environment Controller
 
-The `EnvironmentController` is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, block heating, and more. The implementation of this interface can be accessed through the `EnvironmentManager`. By default, all methods in the controller return `0`, `false`, or `null` (depending on the return type of course). In order to get them to do anything, you will need to write your own *decorator* of the controller by extending the `EnvironmentControllerDecorator` class. Your implementation will then need to be registered through the `EnvironmentManager` in order to take effect.
+The `EnvironmentController` is an interface that provides configuration and values for wetness change per tick, passive temperature change per tick, block heating, and more. The implementation of this interface can be accessed through the `EnvironmentManager`. By default, all methods in the controller return `0`, `false`, or `null` (depending on the return type of course), unless specified otherwise. In order to get them to do anything, you will need to write your own *decorator* of the controller by extending the `EnvironmentControllerDecorator` class. Your implementation will then need to be registered through the `EnvironmentManager` in order to take effect.
 
 Individual methods are documented in their respective javadoc in the source.
 
@@ -26,6 +26,8 @@ As an alternative to event registration, you can directly register a controller 
 # Events
 
 The only other event as of writing is the `CAN_APPLY_PASSIVE_TEMPERATURE_CHANGE` event in `PlayerEnvironmentEvents`. This event is used to check if a player can or cannot be subjected to a passive temperature change. If any listener returns `false`, all further processing is stopped and the result of the event will be `false`. In order for the event to be triggered, a non-zero temperature change must be computed by `EnvironmentController#getLocalTemperatureChange`.
+
+There are also a few events in the [Extra APIs](https://github.com/TheDeathlyCow/thermoo/wiki/Mod-Usage#extra-apis)
 
 # Examples
 
