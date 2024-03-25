@@ -1,8 +1,8 @@
-Thermoo is a temperature library mod for Minecraft, targeting the Fabric ecosystem. It is meant to help provide compatibility between mods and datapacks that use temperature as a core mechanic, such as Frostiful. Using this mod on its own will have no gameplay or visual effects.
+Thermoo is a temperature library mod for Minecraft, targeting the Fabric and Quilt ecosystems. It is meant to help provide compatibility between mods and datapacks that use temperature as a core mechanic, such as Frostiful or Scorchful. Using this mod on its own will have no gameplay or visual effects.
 
 # For Players
 
-Thermoo is a library mod, and as such by itself will not have any gameplay effects. *However* an important note is that if any mod requests it - Thermoo can and will apply a passive change in temperature from the environment. This change can be configured in Thermoo itself, assuming no other mod changes the controller. For details, see the [Config page](https://github.com/TheDeathlyCow/thermoo/wiki/Config)
+Thermoo is a library mod, and as such by itself will not have few, if any gameplay effects. For mods that use Thermoo see [Frostiful](https://github.com/TheDeathlyCow/frostiful/wiki) and [Scorchful](https://github.com/TheDeathlyCow/scorchful/wiki)
 
 # For Developers
 
