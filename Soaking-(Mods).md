@@ -1,8 +1,8 @@
-Similar to temperature, wetness is also a tracked attribute in Thermoo. Soakble entities are defined through the `Soakable` interface, which is interface injected into `LivingEntity` so that you may use its methods without needing to cast instances of `LivingEntity`. Wetness is also a synced data attribute of all living entities. It is tracked as a bounded variable between 0 and 600 called `WetTicks`. 
+Similar to temperature, wetness is also a tracked attribute in Thermoo. Soakble entities are defined through the `Soakable` interface, which is interface injected into `LivingEntity` so that you may use its methods without needing to cast instances of `LivingEntity`. Wetness is also a synced data attribute of all living entities. 
 
 # Usage
 
-Wetness is most commonly used in conjunction with passive temperature changes. When dealing with wetness, it is advised to use the method `Soakable#thermoo$getSoakedScale` over `Soakable#thermoo$getWetTicks` as it is scaled to the max wetness, and the individual units of wetness are an arbitrary unit without much meaning. An example of how wetness is used can be found in [Frostiful]()
+Wetness is most commonly used in conjunction with passive temperature changes. When dealing with wetness, it is advised to use the method `Soakable#thermoo$getSoakedScale` over `Soakable#thermoo$getWetTicks` as it is scaled to the max wetness, and the individual units of wetness are an arbitrary unit without much meaning. An example of how wetness is used can be found in [Scorchful](https://github.com/TheDeathlyCow/scorchful)
 
 # Examples
 
@@ -17,7 +17,7 @@ entity.thermoo$setWetTicks(10); // works without needing to cast to TemperatureA
 ## Example: Getting wetness of an entity
 
 ```java
-LivingEntity entity; // source this from somwhere
+LivingEntity entity; // source this from somewhere
 
 int wet = entity.thermoo$getWetTicks();
 ```
@@ -32,4 +32,4 @@ float scale = entity.thermoo$getSoakedScale(); // Returns percentage scale from 
 ```
 
 
-**Next:** [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
+➡️ **Next:** [Environment Controller and Events](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods))
