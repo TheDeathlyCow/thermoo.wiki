@@ -19,9 +19,6 @@
 
 ## Datapack Usage
 
-
-# Usage
-
 1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks))
 2. [Commmands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
 3. [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
