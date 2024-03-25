@@ -35,9 +35,9 @@ The following guides provide explanations and examples for using temperature in 
 
 These are extra APIs, primarily meant to promote integration with other mods:
 
-1. [Temperature Unit API](./Temperature-Unit-API)
-2. [Seasons Integration API](./Seasons-Integration-API)
-3. [Status Bar Overlay API](./Status-Bar-Overlay-API)
+* [Temperature Unit API](./Temperature-Unit-API)
+* [Seasons Integration API](./Seasons-Integration-API)
+* [Status Bar Overlay API](./Status-Bar-Overlay-API)
 
 # FAQ
 
