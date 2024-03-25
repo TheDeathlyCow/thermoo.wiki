@@ -1,6 +1,4 @@
-## Home 
-
-* [Home](./)
+## [Home](./) 
 
 ## [Mod Usage](./Mod-Usage)
 
