@@ -8,7 +8,7 @@ Add the repository to your `build.gradle`
 ```gradle
 repositories {
     maven { url "https://jitpack.io/" }
-    // needed as Thermoo uses cardinal components 
+    // Needed as Thermoo uses Cardinal Components 
     maven {
 	name = "Ladysnake Mods"
 	url = 'https://maven.ladysnake.org/releases'
