@@ -30,6 +30,28 @@ Schema:
 }
 ```
 
+# Examples
+
+Is cold predicate:
+```json
+{
+    "condition": "thermoo:temperature",
+    "value": {
+        "max": 0
+    }
+}
+```
+
+Is warm predicate:
+```json
+{
+    "condition": "thermoo:temperature",
+    "value": {
+        "min": 0
+    }
+}
+```
+
 If the 'this' entity is not soakable, returns false. 
 
 Both scale and value must pass to return true. 
