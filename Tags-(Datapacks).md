@@ -5,4 +5,4 @@ Thermoo comes with a number of important entity type tags that control which ent
 * `#thermoo:benefits_from_cold`: Entities belonging to this tag benefit from the effects of freezing. If the type is also included in `#thermoo:cold_immune`, this tag will override their cold immunity and ensure that they are actually capable of freezing. 
 * `#thermoo:benefits_from_heat`: Entities belonging to this tag benefit from the effects of heating. If the type is also included in `#thermoo:heat_immune`, this tag will override their cold immunity and ensure that they are actually capable of heating. 
 
-➡️ **Next:** [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
+➡️ **Next:** [Custom Loot Conditions](https://github.com/TheDeathlyCow/thermoo/wiki/Custom-Loot-Conditions)
