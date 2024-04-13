@@ -26,7 +26,7 @@ JSON files should be placed in `data/<namespace>/thermoo/item_attribute_modifier
         // you can also use a tag here
         "tag": "example:all_helmets"
     },
-    // replace with any equipment slot, like CHEST, LEGS, FEET, MAINHAND, OFFHAND
+    // replace with any equipment slot, like chest, legs, feet, mainhand, offhand
     "slot": "head"
 }
 ```
