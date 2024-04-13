@@ -4,10 +4,10 @@ Temperature effects are data-driven ways of adding effects to temperature under 
 
 Temperature effects come in the following JSON format:
 
-* `type`: Resource location/Identifier of the type (see below). By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:scaling_attribute_modifier`, and `thermoo:freeze_damage_legacy`
-* `entity`: A [datapack predicate](https://minecraft.fandom.com/wiki/Predicate). OPTIONAL: If not specified, treated as always evaluating to `true`. 
+* `type`: Resource location/Identifier of the type (see below). By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:scaling_attribute_modifier`, `thermoo:damage`, or `thermoo:sequence`
+* `entity`: A [datapack predicate](https://minecraft.wiki/w/Predicate). OPTIONAL: If not specified, treated as always evaluating to `true`. 
 * `entity_type`: Resource location/Identifier of an entity type, for example `minecraft:player` or `frostiful:frostologer`. Only ticks the effect for that entity type. Is generally more efficient than using a predicate, as the effect won't be ticked at all for other types. OPTIONAL: Defaults to `null`, which ticks the effect for all entity types.
-* `temperature_scale_range`: An int provider that specifies at what temperature *scales* the effect should apply on. Note that the scale is a percentage from 0-1, not their actual temperature value. OPTIONAL: will accept any temperature scale if not specified
+* `temperature_scale_range`: An int provider that specifies at what temperature *scales* the effect should apply on. Note that the scale is a percentage from -1 to +1, not their actual temperature value. OPTIONAL: will accept any temperature scale if not specified
 * `config`: A JSON compound. Its form is dependent on the value of `type`
 
 # Temperature Effect Types
@@ -58,7 +58,7 @@ If the type is `thermoo:damage`, the `config` has the following format:
 * `damage_interval`: Integer, the number of ticks between each damage pulse
 * `damage_type`: String Resource Location/Identifier, the damage type to apply to the entity.
 
-## Freeze Damage Legacy
+## Freeze Damage Legacy (removed in 1.20.2+)
 
 The freeze damage legacy affect will apply freeze damage every few ticks to entities when they match the predicate. This is called "legacy" because in 1.19.4, the way damage is applied is changed to be data-driven. This effect hard codes freeze damage rather than allowing for arbitrary damage types. This effect is deprecated in 1.19.4+, but is kept for posterity. 
 
@@ -83,7 +83,7 @@ If the type is `thermoo:sequence`, the `config` has the following format:
 
 # Defining Custom effects (Mods only!)
 
-You can easily define your own custom temperature effects by extending the class `TemperatureEffect` and then registering an instance into the custom registry `ThermooRegistries.TEMPERATURE_EFFECTS`. You can also reuse some temperature effects such as the `LegacyDamageTemperatureEffect` if you wish to create variants of it for other forms of damage (e.g. burn damage). Scorchful does this to create sound temperature effect, which you can see [here](https://github.com/TheDeathlyCow/scorchful/blob/main/src/main/java/com/github/thedeathlycow/scorchful/temperature/SoundTemperatureEffect.java)
+You can easily define your own custom temperature effects by extending the class `TemperatureEffect` and then registering an instance into the custom registry `ThermooRegistries.TEMPERATURE_EFFECTS`. Scorchful does this to create sound temperature effect, which you can see [here](https://github.com/TheDeathlyCow/scorchful/blob/main/src/main/java/com/github/thedeathlycow/scorchful/temperature/SoundTemperatureEffect.java)
 
 # Examples
 
