@@ -63,3 +63,6 @@ Is max temperature predicate:
     "scale": 1.0
 }
 ```
+
+
+➡️ **Next:** [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
