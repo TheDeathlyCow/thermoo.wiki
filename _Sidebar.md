@@ -20,5 +20,6 @@
 1. [Temperature Basics](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks))
 2. [Commmands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
 3. [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
-4. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
-5. [Item Attribute Modifiers (Experimental)](./Item-Attribute-Modifiers)
+4. [Custom Loot Conditions](https://github.com/TheDeathlyCow/thermoo/wiki/Custom-Loot-Conditions)
+5. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
+6. [Item Attribute Modifiers (Experimental)](./Item-Attribute-Modifiers)
