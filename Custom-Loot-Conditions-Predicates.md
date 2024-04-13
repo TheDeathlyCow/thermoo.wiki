@@ -1,0 +1,35 @@
+Thermoo defines some custom types of loot conditions. There is one for temperature, and one for soaking.
+
+# Temperature loot condition
+
+Requires a 'this' entity loot context variable.
+
+Schema:
+```json5
+{
+    "condition": "thermoo:temperature",
+    "value": IntRange, // Checks the actual temperature value. Optional, accepts any if unspecified.
+    "scale": DoubleRange // Checks the temperature scale. Optional, accepts any if unspecified.
+}
+```
+
+If the 'this' entity is not temperature aware, returns false. 
+
+Both scale and value must pass to return true. 
+
+# Soaked loot condition
+
+Requires a 'this' entity loot context variable.
+
+Schema:
+```json5
+{
+    "condition": "thermoo:soaked",
+    "value": IntRange, // Checks the actual soaking value. Optional, accepts any if unspecified.
+    "scale": DoubleRange // Checks the soaking scale. Optional, accepts any if unspecified.
+}
+```
+
+If the 'this' entity is not soakable, returns false. 
+
+Both scale and value must pass to return true. 
