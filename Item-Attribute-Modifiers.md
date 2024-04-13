@@ -15,7 +15,7 @@ JSON files should be placed in `data/<namespace>/thermoo/item_attribute_modifier
         "uuid": "413a10a0-bf0b-47db-a9a9-2eb3dda3bbaf",
         "name": "Test",
         "value": -1.0,
-        "operation": "ADDITION"
+        "operation": "addition"
     },
     "item": {
         "items": [
@@ -27,6 +27,6 @@ JSON files should be placed in `data/<namespace>/thermoo/item_attribute_modifier
         "tag": "example:all_helmets"
     },
     // replace with any equipment slot, like CHEST, LEGS, FEET, MAINHAND, OFFHAND
-    "slot": "HEAD"
+    "slot": "head"
 }
 ```
