@@ -27,6 +27,10 @@ JSON files should be placed in `data/<namespace>/thermoo/item_attribute_modifier
         "tag": "example:all_helmets"
     },
     // replace with any equipment slot, like chest, legs, feet, mainhand, offhand
-    "slot": "head"
+    "slot": "head",
+    // boolean value, false by default. See below for an explanation.
+    "require_preferred_slot": false
 }
 ```
+
+The `require_preferred_slot` field only applies the modifier if the given slot is the item's preferred slot. For example: if the item is a helmet, then it only applies to the head slot. If this is true and the item does not have a preferred slot, then the preferred slot will fall back to the main hand. This is useful when using tags that overlap different types of equipment across multiple item attribute modifiers, but you only want to apply the modifier to one slot. 
