@@ -4,11 +4,13 @@ Temperature effects are data-driven ways of adding effects to temperature under 
 
 Temperature effects come in the following JSON format:
 
-* `type`: Resource location/Identifier of the type (see below). By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:scaling_attribute_modifier`, `thermoo:damage`, or `thermoo:sequence`
+* `type`: Resource location/Identifier of the type (see below). By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:scaling_attribute_modifier`, `thermoo:damage`, `thermoo:function`, or `thermoo:sequence`
 * `entity`: A [datapack predicate](https://minecraft.wiki/w/Predicate). OPTIONAL: If not specified, treated as always evaluating to `true`. 
 * `entity_type`: Resource location/Identifier of an entity type, for example `minecraft:player` or `frostiful:frostologer`. Only ticks the effect for that entity type. Is generally more efficient than using a predicate, as the effect won't be ticked at all for other types. OPTIONAL: Defaults to `null`, which ticks the effect for all entity types.
 * `temperature_scale_range`: An int provider that specifies at what temperature *scales* the effect should apply on. Note that the scale is a percentage from -1 to +1, not their actual temperature value. OPTIONAL: will accept any temperature scale if not specified
 * `config`: A JSON compound. Its form is dependent on the value of `type`
+* `loading_priority`: An integer. Allows load-order independent overriding of temperature effects from other mods/datapacks, to support the creation of compatibility patches. An effect a higher priority will always load before an effect at the same resource location with a lower priority. OPTIONAL: defaults to 0. 
+* Temperature effects also support the Fabric Resource Conditions API. See: https://github.com/FabricMC/fabric/pull/1656
 
 # Temperature Effect Types
 
@@ -68,6 +70,19 @@ If the type is `thermoo:freeze_damage_legacy`, the `config` has the following fo
 
 * `amount`: The amount of freeze damage to apply
 * `damage_interval`: The number of ticks between pulses of damage
+
+## Function
+
+A temperature effect that executes [datapack functions](https://minecraft.wiki/w/Function_(Java_Edition)) on an interval. Supports macro functions.
+
+### Config JSON format
+
+If the type is `thermoo:function`, the `config` has the following format:
+
+* `function`: The ID of the function to execute.
+* `arguments`: A string that is the SNBT representation of the function's macro arguments. Must be supplied if and only if the specified `function` is a macro function.
+* `interval`: A positive integer that is the time, in ticks, between executions of the `function`. OPTIONAL: Defaults to 20, or once per second.
+* `permission_level`: The [permission level](https://minecraft.wiki/w/Permission_level) of the function to execute. OPTIONAL: Defaults to 2, which is the normal permission level for functions. Note that this does not respect the function permission level set in `server.properties`, it is only what is set here. 
 
 ## Sequence 
 
