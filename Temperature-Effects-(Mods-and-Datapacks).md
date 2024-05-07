@@ -16,7 +16,7 @@ Temperature effects come in the following JSON format:
 
 ## Empty
 
-The empty temperature effect, as the name implies, does nothing. It is primarily useful for overriding/deleting temperature effects from higher-priority mods or datapacks.
+The empty temperature effect, as the name implies, does nothing. It is primarily useful for overriding/deleting temperature effects from lower-priority mods or datapacks.
 
 ### Config JSON format
 
