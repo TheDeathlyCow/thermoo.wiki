@@ -8,4 +8,4 @@ The following guides provide explanations and examples for using temperature in 
 2. [Commmands](https://github.com/TheDeathlyCow/thermoo/wiki/Commands-(Datapacks))
 3. [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
 4. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
-5. [Item Attribute Modifiers (Experimental)](./Item-Attribute-Modifiers)
+5. [Item Attribute Modifiers (Removed in 1.21+)](./Item-Attribute-Modifiers)
