@@ -14,6 +14,8 @@ Temperature effects come in the following JSON format:
 
 # Temperature Effect Types
 
+---
+
 ## Empty
 
 The empty temperature effect, as the name implies, does nothing. It is primarily useful for overriding/deleting temperature effects from lower-priority mods or datapacks.
@@ -21,6 +23,8 @@ The empty temperature effect, as the name implies, does nothing. It is primarily
 ### Config JSON format
 
 If the `type` is `thermoo:empty`, the `config` can be left as an empty object. Note that it must still be specified!
+
+---
 
 ## Status Effect
 
@@ -33,6 +37,8 @@ If the type is `thermoo:status_effect`, the `config` has the following format:
     - `type`: A resource location/identifier of the status effect type. For example, `minecraft:speed` 
     - `duration`: The time (in ticks) the status effect will be applied for. OPTIONAL: defaults to 20 if not specified
     - `amplifier`: The amplifier of the status effect
+
+---
 
 ## Scaling Attribute Modifier
 
@@ -48,6 +54,8 @@ If the type is `thermoo:scaling_attribute_modifier`, the `config` has the follow
 * `name`: The name of the modifier. OPTIONAL: defaults to the empty string if not specified
 * `operation`: Enum. How to apply the modifier. Must be one of `ADDITION`, `MULTIPLY_BASE`, or `MULTIPLY_TOTAL`. 
 
+---
+
 ## Damage
 
 Applies damage to the entity in regular intervals, or "pulses". 
@@ -60,6 +68,8 @@ If the type is `thermoo:damage`, the `config` has the following format:
 * `damage_interval`: Integer, the number of ticks between each damage pulse
 * `damage_type`: String Resource Location/Identifier, the damage type to apply to the entity.
 
+---
+
 ## Freeze Damage Legacy (removed in 1.20.2+)
 
 The freeze damage legacy affect will apply freeze damage every few ticks to entities when they match the predicate. This is called "legacy" because in 1.19.4, the way damage is applied is changed to be data-driven. This effect hard codes freeze damage rather than allowing for arbitrary damage types. This effect is deprecated in 1.19.4+, but is kept for posterity. 
@@ -70,6 +80,8 @@ If the type is `thermoo:freeze_damage_legacy`, the `config` has the following fo
 
 * `amount`: The amount of freeze damage to apply
 * `damage_interval`: The number of ticks between pulses of damage
+
+---
 
 ## Function
 
@@ -84,6 +96,8 @@ If the type is `thermoo:function`, the `config` has the following format:
 * `interval`: A positive integer that is the time, in ticks, between executions of the `function`. OPTIONAL: Defaults to 20, or once per second.
 * `permission_level`: The [permission level](https://minecraft.wiki/w/Permission_level) of the function to execute. OPTIONAL: Defaults to 2, which is the normal permission level for functions. Note that this does not respect the function permission level set in `server.properties`, it is only what is set here. 
 
+---
+
 ## Sequence 
 
 A meta-temperature effect that can be used to apply several other child effects in sequence. The child effects will only apply if the parent effect can be applied as well. This is useful when you have many different effects that should apply under the same conditions. 
@@ -95,6 +109,8 @@ Note: For child effects, there is not much additional performance gain from the 
 If the type is `thermoo:sequence`, the `config` has the following format:
 
 * `children`: An inline list of other temperature effects. 
+
+---
 
 # Defining Custom effects (Mods only!)
 
