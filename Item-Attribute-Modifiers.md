@@ -1,8 +1,8 @@
-# Item Attribute Modifiers (Experimental)
+# Item Attribute Modifiers (Removed in 1.21+)
 
 Item attribute modifiers allow datapacks to modify the default attributes of items easily. This is particularly useful for mod pack developers who want to add [attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks)#resistances) to non-Thermoo based modded armors. It allows for attributes to be applied to items based on both tags and item IDs. 
 
-⚠️ This feature is still **experimental** and could change or even be removed in future versions of Thermoo. A particular issue is that it could cause some lag issues when there are a lot of attribute modifiers defined by the datapack and a lot of item stacks are created at once. Furthermore, MC 1.20.5's changes to item stack NBT may make this almost entirely redundant or broken. Proceed with caution! 
+⚠️ This feature was *removed* in Thermoo 4.0 (for 1.21) due to massive underlying changes in the item NBT format. A replacement API similar to this may or may not return in the future. 
 
 # Example JSON file
 
