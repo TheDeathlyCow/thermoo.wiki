@@ -22,4 +22,4 @@
 3. [Tags](https://github.com/TheDeathlyCow/thermoo/wiki/Tags-(Datapacks))
 4. [Custom Loot Conditions](https://github.com/TheDeathlyCow/thermoo/wiki/Custom-Loot-Conditions)
 5. [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks))
-6. [Item Attribute Modifiers (Experimental)](./Item-Attribute-Modifiers)
+6. [Item Attribute Modifiers (Removed in 1.21+)](./Item-Attribute-Modifiers)
