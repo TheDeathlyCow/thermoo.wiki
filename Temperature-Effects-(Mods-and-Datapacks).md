@@ -10,8 +10,8 @@ Temperature effects come in the following JSON format:
 * `entity`: A [datapack predicate](https://minecraft.wiki/w/Predicate). OPTIONAL: If not specified, treated as always evaluating to `true`. 
 * `entity_type`: Resource location/Identifier of an entity type, for example `minecraft:player` or `frostiful:frostologer`. Only ticks the effect for that entity type. Is generally more efficient than using a predicate, as the effect won't be ticked at all for other types. OPTIONAL: Defaults to `null`, which ticks the effect for all entity types.
 * `temperature_scale_range`: An int provider that specifies at what temperature *scales* the effect should apply on. Note that the scale is a percentage from -1 to +1, not their actual temperature value. OPTIONAL: will accept any temperature scale if not specified
-* `config`: A JSON compound. Its form is dependent on the value of `type`
-* `loading_priority`: An integer. Allows load-order independent overriding of temperature effects from other mods/datapacks, to support the creation of compatibility patches. An effect a higher priority will always load before an effect at the same resource location with a lower priority. OPTIONAL: defaults to 0. 
+* `config`: A JSON compound. Its form is dependent on the value of `type` (see below for details)
+* `loading_priority`: An integer. Allows load-order independent overriding of temperature effects from other mods/datapacks, to support the creation of compatibility patches. An effect of a higher priority will always load before an effect at the same resource location with a lower priority. OPTIONAL: defaults to 0. 
 * Temperature effects also support the Fabric Resource Conditions API. See: https://github.com/FabricMC/fabric/pull/1656
 
 # Temperature Effect Types
