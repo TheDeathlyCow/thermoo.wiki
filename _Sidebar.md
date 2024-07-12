@@ -14,6 +14,7 @@
 * [Temperature Unit API](./Temperature-Unit-API)
 * [Seasons Integration API](./Seasons-Integration-API)
 * [Status Bar Overlay API](./Status-Bar-Overlay-API)
+* [Armor Materials API](./Armor-Materials-API)
 
 ## 📦 [Datapack Usage](./Datapack-Usage)
 
