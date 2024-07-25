@@ -16,5 +16,5 @@ Again, these tags are just for convention. You don't have to use them. In fact, 
 * `thermoo:very_weak_to_cold` and `thermoo:very_weak_to_heat`- armor materials that should remove a lot of frost/heat resistance (respectively)
 * `thermoo:weak_to_cold` and `thermoo:weak_to_heat`- armor materials that should remove a little frost/heat resistance (respectively)
 
-> ![NOTE]
+> [!NOTE]
 > These are *Armor Material* tags, so their elements are armour materials (like `minecraft:chainmail`), and they go in `data/thermoo/tags/armor_material/${tag_path}.json`. 
