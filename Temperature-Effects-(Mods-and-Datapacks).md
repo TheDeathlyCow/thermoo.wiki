@@ -6,7 +6,7 @@ Temperature effects are data-driven ways of adding effects to temperature under 
 
 Temperature effects come in the following JSON format:
 
-* `type`: Resource location/Identifier of the type (see below). By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:scaling_attribute_modifier`, `thermoo:damage`, `thermoo:function`, or `thermoo:sequence`
+* `type`: Resource location/Identifier of the type (see below). By default, Thermoo allows for `thermoo:empty`, `thermoo:status_effect`, `thermoo:attribute_modifier`, `thermoo:scaling_attribute_modifier`, `thermoo:damage`, `thermoo:function`, or `thermoo:sequence`
 * `entity`: A [datapack predicate](https://minecraft.wiki/w/Predicate). OPTIONAL: If not specified, treated as always evaluating to `true`. 
 * `entity_type`: Resource location/Identifier of an entity type, for example `minecraft:player` or `frostiful:frostologer`. Only ticks the effect for that entity type. Is generally more efficient than using a predicate, as the effect won't be ticked at all for other types. OPTIONAL: Defaults to `null`, which ticks the effect for all entity types.
 * `temperature_scale_range`: An int provider that specifies at what temperature *scales* the effect should apply on. Note that the scale is a percentage from -1 to +1, not their actual temperature value. OPTIONAL: will accept any temperature scale if not specified
@@ -42,6 +42,21 @@ If the type is `thermoo:status_effect`, the `config` has the following format:
 
 ---
 
+## Attribute Modifier
+
+The attribute modifier applies a fixed attribute modifier to the affected entity
+
+### Config JSON format
+
+If the type is `thermoo:attribute_modifier`, the `config` has the following format:
+
+* `value`: Float, the value of the modifier.
+* `attribute_type`: Resource Location/Identifier of the attribute type to apply the modifier to
+* `id`: The ID of the modifier. Must be formatted as a valid identifier/resource location, e.g. `example:slow_from_freezing`. 
+* `operation`: Enum. How to apply the modifier. Must be one of `add_value`, `add_multiplied_base`, or `add_multiplied_total`. 
+
+---
+
 ## Scaling Attribute Modifier
 
 The scaling attribute modifier applies an attribute modifier that scales with the entity's temperature
@@ -50,7 +65,7 @@ The scaling attribute modifier applies an attribute modifier that scales with th
 
 If the type is `thermoo:scaling_attribute_modifier`, the `config` has the following format:
 
-* `scale`: Float, the multiplier of the strength of the modifier against the temperature scale of the entity. OPTIONAL: defaults to 1 if not specified
+* `scale`: Float, the multiplier of the strength of the modifier against the temperature scale of the entity. This is basically the maximum value of the  modifier when the absolute value of the affected entity's temperature scale is 1. OPTIONAL: defaults to 1 if not specified
 * `attribute_type`: Resource Location/Identifier of the attribute type to apply the modifier to
 * `id`: The id of the modifier. Must be formatted as a valid identifier/resource location, e.g. `thermoo:slow_from_freezing`. 
 * `operation`: Enum. How to apply the modifier. Must be one of `add_value`, `add_multiplied_base`, or `add_multiplied_total`. 
