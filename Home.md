@@ -12,7 +12,7 @@ Thermoo is a library mod, and as such by itself will not have few, if any gamepl
 
 # 👨‍💻 For maintainers
 
-* [Testing Policy](./Testing-Policy)
+* [Testing Policy](./Testing-Policy) this is for me (TheDeathlyCow) to personally document my testing strategy for Thermoo
 
 # Examples
 
