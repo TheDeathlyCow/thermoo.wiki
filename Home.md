@@ -10,6 +10,10 @@ Thermoo is a library mod, and as such by itself will not have few, if any gamepl
 
 * 📦 For Datapacks: Thermoo can be used with Datapacks without requiring clients to also use Thermoo. For details, see the [datapack usage](https://github.com/TheDeathlyCow/thermoo/wiki/Datapack-Usage) page.
 
+# 👨‍💻 For maintainers
+
+* [Testing Policy](./Testing-Policy)
+
 # Examples
 
 The best example of how to use Thermoo is provided by the mods [Frostiful](https://github.com/TheDeathlyCow/frostiful/) and [Scorchful](https://github.com/TheDeathlyCow/scorchful/), as they are made by me! They include examples on how to apply temperature, how to listen to temperature-related events, how to use the datapack integrations, and how to display temperature to the player. However, if you have any questions feel free to ask on my [Discord](https://discord.gg/aqASuWebRU)
