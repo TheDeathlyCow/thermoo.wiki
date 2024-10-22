@@ -9,7 +9,7 @@ Thermoo comes with a number of important entity type tags that control which ent
 
 # Conventional consumable item tags 
 
-These are custom conventional tags in Thermoo. They have no functionality by themselves, and are just meant to provide a standardized way of handling consumable item tags.
+These are custom conventional tags in Thermoo. They provide no functionality in Thermoo as-is, they are just meant to provide a standardized way of handling consumable item tags.
 
 * `#thermoo:consumable/cooling`: foods that are cold 
 * `#thermoo:consumable/warming`: foods that are warm
