@@ -3,7 +3,7 @@
 Item attribute modifiers allow datapacks to modify the default attributes of items easily. This is particularly useful for mod pack developers who want to add [attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks)#resistances) to non-Thermoo based modded armors. It allows for attributes to be applied to items based on both tags and item IDs. 
 
 > [!WARNING]
-> This feature was *removed* in Thermoo 4.0 (for 1.21) due to the massive changes to items. In Thermoo 4.x for Minecraft 1.21.1, you can use the [Armor Material API](./Armor-Materials-API). I would also recommend checking out [the Item Components mod on Modrinth](https://modrinth.com/mod/item-components) (also available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/item-components)) for Minecraft 1.21.2 and above.
+> This feature was *removed* in Thermoo 4.0 (for 1.21) due to the massive changes to items. In Thermoo 4.x for Minecraft 1.21.1, you can use the [Armor Material API](./Armor-Materials-API). I would also recommend checking out [the Item Components mod on Modrinth](https://modrinth.com/mod/item-components) (also available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/item-components)) for more powerful item modification needs.
 
 # Example JSON file
 
