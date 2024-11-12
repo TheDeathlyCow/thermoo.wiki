@@ -1,4 +1,7 @@
-Thermoo provides four attributes related to temperature, two for each 'form' of temperature (cooling/heating). They are Minimum Temperature (`thermoo:generic.min_temperature`), Maximum Temperature (`thermoo:generic.max_temperature`), Frost Resistance (`thermoo:generic.frost_resistance`), and Heat Resistance (`thermoo:generic.heat_resistance`). 
+Thermoo provides four attributes related to temperature, two for each 'form' of temperature (cooling/heating). They are Minimum Temperature (`thermoo:min_temperature`), Maximum Temperature (`thermoo:max_temperature`), Frost Resistance (`thermoo:frost_resistance`), and Heat Resistance (`thermoo:heat_resistance`). 
+
+> [!NOTE]
+> In Thermoo 4.x and below (for Minecraft 1.21.1 and below) all Thermoo attributes had a `generic` prefix in their name. For example, `thermoo:generic.frost_resistance`. In Thermoo 5.0 and above (for Minecraft 1.21.2+), this was removed. Please use the appropriate ID for your version!
 
 ## Minimum and Maximum
 
