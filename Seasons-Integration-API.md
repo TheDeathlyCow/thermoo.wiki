@@ -6,5 +6,5 @@ Thermoo also provides the ability for mods to integrate with Seasons mods. Therm
 
 # Season Events
 
-* `GET_CURRENT_SEASON` - gets the current temperate season (autumn, spring, winter, summer) for the world, or empty if no season mod is available. Mods can use `ThermooSeasons.getCurrentSeason(World)` as a shorthand to invoke this event to query the current season.
-* `GET_CURRENT_TROPICAL_SEASON` - gets the current *tropical* season (wet or dry) at the position in the world, or empty if either the queried position is not tropical, or if no tropical season mod is available. Mods can use `ThermooSeasons.getCurrentTropicalSeason(World, BlockPos)` as a shorthand to invoke this event to query the current season.
+* `GET_CURRENT_SEASON` - gets the current temperate season (autumn, spring, winter, summer) for the world, or empty if no season mod is available. Mods can use `ThermooSeason.getCurrentSeason(World)` as a shorthand to invoke this event to query the current season.
+* `GET_CURRENT_TROPICAL_SEASON` - gets the current *tropical* season (wet or dry) at the position in the world, or empty if either the queried position is not tropical, or if no tropical season mod is available. Mods can use `ThermooSeason.getCurrentTropicalSeason(World, BlockPos)` as a shorthand to invoke this event to query the current season.
