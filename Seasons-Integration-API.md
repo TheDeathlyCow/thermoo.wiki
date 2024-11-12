@@ -2,7 +2,7 @@ Thermoo also provides the ability for mods to integrate with Seasons mods. Therm
 
 # Thermoo Seasons 
 
-`ThermooSeasons` is a mod-agnostic enum provided by Thermoo to represent the four temperature seasons and the two tropical seasons. The temperate seasons are Spring, Summer, Autumn (or Fall), and Winter. The tropical seasons are wet and dry. 
+`ThermooSeason` is a mod-agnostic enum provided by Thermoo to represent the four temperature seasons and the two tropical seasons. The temperate seasons are Spring, Summer, Autumn (or Fall), and Winter. The tropical seasons are wet and dry. 
 
 # Season Events
 
