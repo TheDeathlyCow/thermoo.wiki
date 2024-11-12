@@ -2,8 +2,9 @@ Thermoo also provides the ability for mods to integrate with Seasons mods. Therm
 
 # Thermoo Seasons 
 
-`ThermooSeasons` is a mod-agnostic enum provided by Thermoo to represent the four basic seasons - Spring, Summer, Autumn (or Fall), and Winter. It does not currently support the tropical wet or dry seasons.
+`ThermooSeasons` is a mod-agnostic enum provided by Thermoo to represent the four temperature seasons and the two tropical seasons. The temperate seasons are Spring, Summer, Autumn (or Fall), and Winter. The tropical seasons are wet and dry. 
 
 # Season Events
 
-Currently, the only season event is `GET_CURRENT_SEASON`. This event returns an optional `ThermooSeason` with the current season. By default, this optional will be empty. Mods can use `ThermooSeasons.getCurrentSeason(World)` as a shorthand for invoking this event to query the current season.
+* `GET_CURRENT_SEASON` - gets the current temperate season (autumn, spring, winter, summer) for the world, or empty if no season mod is available. Mods can use `ThermooSeasons.getCurrentSeason(World)` as a shorthand to invoke this event to query the current season.
+* `GET_CURRENT_TROPICAL_SEASON` - gets the current *tropical* season (wet or dry) at the position in the world, or empty if either the queried position is not tropical, or if no tropical season mod is available. Mods can use `ThermooSeasons.getCurrentTropicalSeason(World, BlockPos)` as a shorthand to invoke this event to query the current season.
