@@ -43,7 +43,7 @@ These are extra APIs, primarily meant to promote integration with other mods:
 * [Temperature Unit API](./Temperature-Unit-API)
 * [Seasons Integration API](./Seasons-Integration-API)
 * [Status Bar Overlay API](./Status-Bar-Overlay-API)
-* [Armor Materials API (1.21.1 only)](./Armor-Materials-API)
+* [Armor Materials API (Deprecated, 1.21.1 only)](./Armor-Materials-API)
 
 # FAQ
 
