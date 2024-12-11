@@ -1,7 +1,7 @@
 The primary use of this API is to provide ways to add [Frost and Heat Resistance](./Temperature-Attributes-(Mods)) to armors as easily as possible. 
 
 > [!WARNING]
-> This feature is exclusive to Thermoo 4.x for Minecraft versions 1.21-1.21.1. In 1.21.2, Minecraft removed the Armor Material registry making this API impossible to update. In order to change the attribute values of items in Minecraft 1.21.2, I would recommend checking out [the Item Components mod on Modrinth](https://modrinth.com/mod/item-components) (also available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/item-components)).
+> This feature is exclusive to Thermoo 4.x for Minecraft versions 1.21-1.21.1, as is deprecated for that version. In 1.21.2, Minecraft removed the Armor Material registry making this API impossible to update. In order to change the attribute values of items in Minecraft 1.21.2, I would recommend checking out [the Item Components mod on Modrinth](https://modrinth.com/mod/item-components) (also available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/item-components)).
 
 # Events
 
