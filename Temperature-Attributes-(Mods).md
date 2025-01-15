@@ -17,15 +17,23 @@ By default, all attributes have a base value of 0. If you wish to set a differen
 
 ## Examples
 
-### Example: Setting a base Minimum Temperature for all living entities
+### Example: Setting a base Minimum Temperature for all mobs
 
 ```java
 public class ExampleMod implements ModInitializer {
-    private static final double BASE_MIN_TEMPERATURE = 40;
+    private static final double MOB_MIN_TEMPERATURE = 40;
     
     @Override
     public void onInitialize() {
-        ThermooAttributes.baseValueEvent(ThermooAttributes.MIN_TEMPERATURE).register((entity, baseValue) -> BASE_MIN_TEMPERATURE );
+        ThermooAttributes.baseValueEvent(ThermooAttributes.MIN_TEMPERATURE).register((entity, baseValue) -> {
+            // baseValue is set by the other listeners, so it is recommended to modify it rather than override it,
+            // and return it as a fallback rather than some other fixed value like 0
+            if (entity instanceof MobEntity) {
+                return baseValue + MOB_MIN_TEMPERATURE ;
+            } else {
+                return baseValue;
+            }
+        );
     }
 }
 ```
