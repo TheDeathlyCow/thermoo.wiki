@@ -29,7 +29,7 @@ public class ExampleMod implements ModInitializer {
             // baseValue is set by the other listeners, so it is recommended to modify it rather than override it,
             // and return it as a fallback rather than some other fixed value like 0
             if (entity instanceof MobEntity) {
-                return baseValue + MOB_MIN_TEMPERATURE ;
+                return baseValue + MOB_MIN_TEMPERATURE;
             } else {
                 return baseValue;
             }
