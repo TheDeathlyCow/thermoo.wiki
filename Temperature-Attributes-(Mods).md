@@ -13,34 +13,21 @@ The attributes of Frost- and Heat Resistance both control how temperature change
 
 ## Setting the base values for these attributes
 
-By default, all attributes have a base value of 0. If you wish to set a different value for this, you will need to set a value with the method `EnvironmentController#getBaseValueForAttribute(EntityAttribute, LivingEntity)`. We will see more about the environment controller later, though you can read about it right now [here](https://github.com/TheDeathlyCow/thermoo/wiki/Environment-Controller-and-Events-(Mods)). Note that the `EntityAttribute` argument will only ever be one of Thermoo's (generic) attributes, and does not apply generally to all entity attributes. 
+By default, all attributes have a base value of 0. If you wish to set a different value for this, you may register a listener for that attribute's base value event, obtained from `ThermooAttributes#baseValueEvent(RegistryEntry<EntityAttribute>)`. Note that the attributes for this method argument must be one of Thermoo's (generic) attributes, an exception will be thrown if it isn't, as this event only applies for those attributes.
 
 ## Examples
 
 ### Example: Setting a base Minimum Temperature for all living entities
 
 ```java
-
-// This is explained more on the controller page, but left here for your convenient reference
-public class AttributeController extends EnvironmentControllerDecorator {
+public class ExampleMod implements ModInitializer {
     private static final double BASE_MIN_TEMPERATURE = 40;
-
-    public AttributeController(EnvironmentController controller) {
-        super(controller);
-    }
-
+    
     @Override
-    public double getBaseValueForAttribute(EntityAttribute attribute, LivingEntity entity) {
-        double base = controller.getBaseValueForAttribute(attribute, entity);
-
-        if (attribute == ThermooAttributes.MIN_TEMPERATURE) {
-            base = BASE_MIN_TEMPERATURE;
-        }
-
-        return base;
+    public void onInitialize() {
+        ThermooAttributes.baseValueEvent(ThermooAttributes.MIN_TEMPERATURE).register((entity, baseValue) -> BASE_MIN_TEMPERATURE );
     }
 }
-
 ```
 
 ### Example: Get the Resistances of an Entity
@@ -52,4 +39,4 @@ double coldResistance = entity.thermoo$getColdResistance(); // get cold (or fros
 double heatResistance = entity.thermoo$getHeatResistance(); // get heat resistance
 ```
 
-➡️ **Next:** [Temperature Changes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Changes-%28Mods%29)
+➡️ **Next:** [Temperature Changes](./Temperature-Changes-%28Mods%29)
