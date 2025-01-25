@@ -16,6 +16,8 @@ JSON files should be placed in `data/<namespace>/thermoo/item_attribute_modifier
         "uuid": "413a10a0-bf0b-47db-a9a9-2eb3dda3bbaf",
         "name": "Test",
         "value": -1.0,
+        // one of: "addition", "multiply_base", "multiply_total"
+        // note, in 1.20.1 it must be all caps 
         "operation": "addition"
     },
     "item": {
