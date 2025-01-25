@@ -30,6 +30,7 @@ JSON files should be placed in `data/<namespace>/thermoo/item_attribute_modifier
         "tag": "example:all_helmets"
     },
     // replace with any equipment slot, like chest, legs, feet, mainhand, offhand
+    // note, in 1.20.1 it must be all caps 
     "slot": "head",
     // boolean value, false by default. See below for an explanation.
     "require_preferred_slot": false
