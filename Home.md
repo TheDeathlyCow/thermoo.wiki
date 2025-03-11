@@ -1,5 +1,6 @@
 > [!NOTE]
 > The Thermoo wiki has moved! The new Thermoo wiki is now available at: https://thermoo.thedeathlycow.com/
+> This wiki will no longer be maintained
 
 Thermoo is a temperature library mod for Minecraft, targeting the Fabric and Quilt ecosystems. It is meant to help provide compatibility between mods and datapacks that use temperature as a core mechanic, such as Frostiful or Scorchful. Using this mod on its own will have no gameplay or visual effects.
 
