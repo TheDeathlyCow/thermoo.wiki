@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/datapacks/item_attribute_modifier_definition/
+
 # Item Attribute Modifiers (Removed in 1.21+)
 
 Item attribute modifiers allow datapacks to modify the default attributes of items easily. This is particularly useful for mod pack developers who want to add [attributes](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks)#resistances) to non-Thermoo based modded armors. It allows for attributes to be applied to items based on both tags and item IDs. 
