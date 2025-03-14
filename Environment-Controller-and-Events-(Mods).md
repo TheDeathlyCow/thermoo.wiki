@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/mods/environment_controller/
+
 Now that we understand how temperature and wetness work, we can now move on to how the environment can affect the player through the `EnvironmentController` and the events.
 
 # Environment Controller
