@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/entity_attributes/
+
 Thermoo provides four attributes related to temperature, two for each 'form' of temperature (cooling/heating). They are Minimum Temperature (`thermoo:min_temperature`), Maximum Temperature (`thermoo:max_temperature`), Frost Resistance (`thermoo:frost_resistance`), and Heat Resistance (`thermoo:heat_resistance`). 
 
 > [!NOTE]
