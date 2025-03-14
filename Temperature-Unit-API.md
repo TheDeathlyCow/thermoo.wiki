@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/mods/temperature_unit/
+
 For mods that prefer to deal with ambient temperature changes in terms of normal units of temperature like Celsius or Fahrenheit, this API is for you! This API helps to convert between temperature units and passive temperature point changes per tick. 
 
 The javadoc of the `TemperatureConverter` class provides a lot of the details, but the gist is that conversions are based on a linear scale where temperatures of 15C - 24C are 0 points per tick, and adding or removing 10C adds or removes 1 temperature point respectively. However, you can configure both the scale and the unit through settings. This desmos graph provides a nice visualization of the scale: https://www.desmos.com/calculator/z1tqbiol9l
