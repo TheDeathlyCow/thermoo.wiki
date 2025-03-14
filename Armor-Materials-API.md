@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/mods/armor_materials/
+
 The primary use of this API is to provide ways to add [Frost and Heat Resistance](./Temperature-Attributes-(Mods)) to armors as easily as possible. 
 
 > [!WARNING]
