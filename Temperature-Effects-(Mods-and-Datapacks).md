@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/datapacks/temperature_effect_definition/
+
 Temperature effects are data-driven ways of adding effects to temperature under certain conditions. Some examples include damage, status effects, and attribute modifiers. They are used by both mods and datapacks. For mods, you should place your files in `src/main/resources/data/[modid]/thermoo/temperature_effect` and for datapacks, they should instead be placed in `[world]/datapacks/your_datapack/data/[namespace]/thermoo/temperature_effect`.
 
 ⚠️ *Note for 1.20 and below: the path of temperature effects was `thermoo/temperature_effects` in these versions, but it has since been updated to a singular form to reflect similar changes made to the vanilla game.*
