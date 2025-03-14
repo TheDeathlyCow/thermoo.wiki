@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/mods/command/
+
 All commands in Thermoo are subcommands of `/thermoo`. Commands all print translated messages to chat, but come with fallbacks to US English.
 
 # Environment
