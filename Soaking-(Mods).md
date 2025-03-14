@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/api_overview/
+
 Similar to temperature, wetness is also a tracked attribute in Thermoo. Soakble entities are defined through the `Soakable` interface, which is interface injected into `LivingEntity` so that you may use its methods without needing to cast instances of `LivingEntity`. Wetness is also a synced data attribute of all living entities. 
 
 # Usage
