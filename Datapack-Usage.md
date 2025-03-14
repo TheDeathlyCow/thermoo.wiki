@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/
+
 Thermoo is a mod, but it can work purely on servers and features a fair amount of datapack integration.
 
 # Usage
