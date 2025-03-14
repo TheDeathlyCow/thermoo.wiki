@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/datapacks/loot_condition/
+
 Thermoo defines some custom types of loot conditions. There is one for temperature, and one for soaking.
 
 # Temperature loot condition
