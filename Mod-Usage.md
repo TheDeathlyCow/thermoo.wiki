@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/
+
 Thermoo can be installed on servers without also requiring clients to install Thermoo, however the temperature and wetness data pieces will still (attempt) to synchronize with clients in case you want to, for example, display these on the HUD in your mod. 
 
 # Setup
