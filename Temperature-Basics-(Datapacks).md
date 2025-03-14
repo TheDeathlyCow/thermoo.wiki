@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://thermoo.thedeathlycow.com/api_overview/
+
 # Temperature
 
 Thermoo tracks a piece of data called `temperature` on all entities that are "alive" (they have health). Temperature is just a number that says how hot or cold an entity is. While this could easily be done with scores, Thermoo is useful when you want to work with other mods or datapacks that may also use temperature as a mechanic, as it provides a single way both types of add-ons can work with this mechanic so that they are compatible with each other. 
